@@ -152,3 +152,26 @@ body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--b
     .hero-title { font-size: 28px; }
     .section-title { font-size: 22px; }
 }
+
+/* ===== CHAPTER PAGES ===== */
+.narrow { max-width: 860px; }
+.chapter-index { display: flex; flex-direction: column; gap: 10px; }
+.chapter-link { display: flex; align-items: center; gap: 14px; background: var(--white); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; text-decoration: none; color: var(--text); transition: all 0.2s; }
+.chapter-link:hover { border-color: var(--primary); box-shadow: var(--shadow); transform: translateX(4px); }
+.ch-no { background: #eff6ff; color: var(--primary); font-weight: 800; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.ch-name { font-weight: 600; flex: 1; }
+.ch-count { color: var(--success); font-size: 13px; font-weight: 600; white-space: nowrap; }
+.key-points { background: var(--white); border: 1px solid var(--border); border-left: 4px solid var(--primary); border-radius: 12px; padding: 24px; margin-bottom: 24px; }
+.key-points h2 { font-size: 20px; margin-bottom: 12px; }
+.key-points ul, .key-points ol { padding-left: 20px; }
+.key-points li, .key-points p { line-height: 1.8; font-size: 15px; margin-bottom: 6px; }
+.key-points a, .note a { color: var(--primary); }
+.sub-title { font-size: 22px; font-weight: 800; margin: 32px 0 8px; }
+.q-opts { font-size: 14px; color: var(--text-light); margin-bottom: 12px; line-height: 1.8; }
+.pager { display: flex; justify-content: space-between; gap: 12px; margin-top: 32px; flex-wrap: wrap; }
+.pager .btn-card { text-decoration: none; font-size: 14px; }
+.note { margin-top: 20px; font-size: 14px; color: var(--text-light); }
+.pyq-table { width: 100%; border-collapse: collapse; background: var(--white); border-radius: 12px; overflow: hidden; margin-bottom: 24px; }
+.pyq-table th, .pyq-table td { padding: 12px 16px; border-bottom: 1px solid var(--border); text-align: left; font-size: 15px; }
+.pyq-table th { background: #eff6ff; color: var(--primary); }
+.page-hero .breadcrumb, .page-hero .breadcrumb a { color: rgba(255,255,255,0.85); }
