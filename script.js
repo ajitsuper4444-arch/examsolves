@@ -77,3 +77,90 @@ document.addEventListener('click', function (e) {
   attach(document.getElementById('siteSearch'), document.getElementById('searchResults'));
   attach(document.getElementById('heroSearch'), document.getElementById('heroResults'));
 })();
+
+// Chapter-end quiz player. Reads the chapter's own verified questions (embedded as JSON by build.py) —
+// MCQs are auto-graded; Short/Long Answer questions use reveal-then-self-mark. No answers are invented
+// or scored on a server; everything happens in the browser.
+function startChapterQuiz(btn) {
+  var box = btn.closest('.quiz-box');
+  var qs = JSON.parse(box.querySelector('.quiz-data').textContent);
+  var player = box.querySelector('.quiz-player');
+  btn.style.display = 'none';
+  player.style.display = 'block';
+  var idx = 0, correct = 0;
+
+  function render() {
+    var q = qs[idx];
+    var html = '<div class="quiz-progress">Question ' + (idx + 1) + ' of ' + qs.length + '</div>';
+    html += '<div class="quiz-q-text">' + q.q + '</div>';
+    if (q.o) {
+      html += '<div class="quiz-opts">' + q.o.map(function (opt, i) {
+        return '<label class="quiz-opt"><input type="radio" name="qzopt"' + ' value="' + i + '"> <span>' + opt + '</span></label>';
+      }).join('') + '</div><button type="button" class="btn btn-primary quiz-check-btn">Check Answer</button>';
+    } else {
+      html += '<button type="button" class="btn btn-primary quiz-reveal-btn">Reveal Answer</button>';
+    }
+    html += '<div class="quiz-feedback"></div><div class="quiz-nav"></div>';
+    player.innerHTML = html;
+    if (q.o) player.querySelector('.quiz-check-btn').addEventListener('click', function () { checkMCQ(q); });
+    else player.querySelector('.quiz-reveal-btn').addEventListener('click', function () { revealAns(q); });
+  }
+
+  function checkMCQ(q) {
+    var checked = player.querySelector('input[name=qzopt]:checked');
+    var fb = player.querySelector('.quiz-feedback');
+    if (!checked) { fb.textContent = 'Please select an option first.'; return; }
+    var chosen = parseInt(checked.value, 10);
+    var opts = player.querySelectorAll('.quiz-opt');
+    opts.forEach(function (o, i) {
+      if (i === q.correct) o.classList.add('opt-correct');
+      else if (i === chosen) o.classList.add('opt-wrong');
+    });
+    if (chosen === q.correct) {
+      correct++;
+      fb.innerHTML = '<span class="feedback-correct">✅ Correct!</span>';
+    } else {
+      fb.innerHTML = '<span class="feedback-wrong">❌ Not quite — the correct answer is highlighted.</span>';
+    }
+    player.querySelectorAll('input[name=qzopt]').forEach(function (r) { r.disabled = true; });
+    player.querySelector('.quiz-check-btn').style.display = 'none';
+    showNav();
+  }
+
+  function revealAns(q) {
+    var fb = player.querySelector('.quiz-feedback');
+    fb.innerHTML = '<div class="quiz-answer">' + q.sol + '</div><div class="quiz-selfmark">' +
+      '<button type="button" class="btn-ghost quiz-got-it">✅ I got it right</button> ' +
+      '<button type="button" class="btn-ghost quiz-missed">❌ I need to review this</button></div>';
+    player.querySelector('.quiz-reveal-btn').style.display = 'none';
+    fb.querySelector('.quiz-got-it').addEventListener('click', function () {
+      correct++;
+      fb.querySelector('.quiz-selfmark').innerHTML = 'Marked: got it ✅';
+      showNav();
+    });
+    fb.querySelector('.quiz-missed').addEventListener('click', function () {
+      fb.querySelector('.quiz-selfmark').innerHTML = 'Marked: review again ❌';
+      showNav();
+    });
+  }
+
+  function showNav() {
+    var nav = player.querySelector('.quiz-nav');
+    var last = idx + 1 >= qs.length;
+    nav.innerHTML = '<button type="button" class="btn btn-primary quiz-next-btn">' + (last ? 'See My Score' : 'Next →') + '</button>';
+    nav.querySelector('.quiz-next-btn').addEventListener('click', function () {
+      if (last) { finish(); } else { idx++; render(); }
+    });
+  }
+
+  function finish() {
+    var pct = Math.round(100 * correct / qs.length);
+    player.innerHTML = '<div class="quiz-score"><h3>Your score: ' + correct + ' / ' + qs.length + ' (' + pct + '%)</h3>' +
+      '<button type="button" class="btn btn-primary quiz-restart-btn">Retry Quiz</button></div>';
+    player.querySelector('.quiz-restart-btn').addEventListener('click', function () {
+      idx = 0; correct = 0; render();
+    });
+  }
+
+  render();
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Functions in Python Class 12 Computer Science – Notes &amp; Solved Questions | ExamSolves</title>
+<meta name="description" content="CBSE Class 12 Computer Science Chapter 1 Functions in Python: key points and 4 board-pattern questions with step-by-step solutions.">
+<link rel="canonical" href="https://examsolves.in/class12/computerscience12/functions-in-python.html">
+<meta property="og:title" content="Functions in Python Class 12 Computer Science – Notes &amp; Solved Questions | ExamSolves">
+<meta property="og:description" content="CBSE Class 12 Computer Science Chapter 1 Functions in Python: key points and 4 board-pattern questions with step-by-step solutions.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://examsolves.in/class12/computerscience12/functions-in-python.html">
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://examsolves.in/index.html"}, {"@type": "ListItem", "position": 2, "name": "Class 12", "item": "https://examsolves.in/class12.html"}, {"@type": "ListItem", "position": 3, "name": "Computer Science", "item": "https://examsolves.in/class12/computerscience12.html"}, {"@type": "ListItem", "position": 4, "name": "Ch 1"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Functions in Python – Class 12 Computer Science", "description": "CBSE Class 12 Computer Science Chapter 1 Functions in Python: key points and 4 board-pattern questions with step-by-step solutions.", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://examsolves.in/class12/computerscience12/functions-in-python.html"}, "author": {"@type": "Organization", "name": "ExamSolves", "url": "https://examsolves.in"}, "publisher": {"@type": "Organization", "name": "ExamSolves", "url": "https://examsolves.in"}, "articleSection": "Computer Science"}</script>
+</head>
+<body data-root="../../">
+<header class="header"><div class="container">
+<a href="../../index.html" class="logo"><span class="logo-icon">📚</span><span class="logo-text">Exam<span class="accent">Solves</span></span></a>
+<nav class="nav"><a href="../../index.html" class="nav-link">Home</a><a href="../../class10.html" class="nav-link">Class 10</a><a href="../../class12.html" class="nav-link active">Class 12</a><a href="../../past-year-papers.html" class="nav-link">Past Papers</a></nav>
+<div class="search-wrap"><input id="siteSearch" class="search-input" type="search" placeholder="Search chapters…" aria-label="Search chapters" autocomplete="off"><div id="searchResults" class="search-results"></div></div>
+<button class="menu-btn" onclick="toggleMenu()" aria-label="Menu">☰</button>
+</div></header>
+<div class="mobile-menu" id="mobileMenu"><a href="../../index.html">🏠 Home</a><a href="../../class10.html">📗 Class 10</a><a href="../../class12.html">📘 Class 12</a><a href="../../past-year-papers.html">📄 Past Papers</a></div>
+<div class="page-hero purple"><div class="container"><div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../class12.html">Class 12</a> › <a href="../../class12/computerscience12.html">Computer Science</a> › Ch 1</div><h1>Chapter 1: Functions in Python <small>(Computational Thinking and Programming-2)</small></h1><p>CBSE Class 12 Computer Science · key points + 4 solved questions</p></div></div><section class="section"><div class="container narrow">
+<div class="key-points"><h2>📝 Key Points</h2><ul><li>Functions in Python are classified into three types: BUILT-IN functions (pre-defined by Python itself, like len() or print()), MODULE-defined functions (provided by importable modules/libraries, like sqrt() from the math module), and USER-DEFINED functions (functions a programmer writes themselves using the def keyword).</li><li>A user-defined function is created using the def keyword, followed by the function name, a parenthesised parameter list, and a colon, with the function body indented below it — functions can accept ARGUMENTS (values passed when the function is called) corresponding to PARAMETERS (variable names listed in the function definition).</li><li>Python supports multiple parameter-passing styles: POSITIONAL parameters (matched to arguments by their order/position) and DEFAULT parameters (parameters assigned a default value in the function definition, used automatically if no corresponding argument is supplied at the call site).</li><li>A function can RETURN a single value or MULTIPLE values (Python returns multiple values as a tuple) using the return statement — a function without an explicit return statement implicitly returns None.</li><li>The FLOW OF EXECUTION in a program with functions moves from the main program to a function call, executes the function body, and then returns control back to the point immediately after the call; VARIABLE SCOPE determines where a variable can be accessed — GLOBAL variables (defined outside all functions) are accessible throughout the program, while LOCAL variables (defined inside a function) are accessible only within that function.</li></ul></div>
+<div class="q-toolbar"><h2 class="sub-title">✍️ Practice Questions (Board Pattern)</h2><button class="btn-ghost" onclick="toggleAll(this)">Show all solutions</button></div>
+<div class="question-list"><div class="question-card" id="q1">
+<div class="q-meta"><span class="q-num">Q1</span><span>MCQ</span><span class="marks">1 Mark</span></div>
+<div class="q-text">Which keyword is used in Python to define a user-defined function?</div><ol class="q-opts" type="a"><li>func</li><li>def</li><li>function</li><li>define</li></ol>
+<button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
+<div class="solution-box"><h5>✅ Solution</h5><p>The 'def' keyword is used in Python to define a user-defined function, followed by the function name, parentheses containing any parameters, and a colon, with the function body indented on subsequent lines.</p><div class="answer">(b) def</div></div>
+</div><div class="question-card" id="q2">
+<div class="q-meta"><span class="q-num">Q2</span><span>Short Answer</span><span class="marks">2 Marks</span></div>
+<div class="q-text">Differentiate between positional parameters and default parameters, with a short example of each.</div>
+<button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
+<div class="solution-box"><h5>✅ Solution</h5><p><pre style="background:#1e1e2e;color:#d4d4dc;padding:12px;border-radius:6px;overflow-x:auto;white-space:pre;font-family:monospace;font-size:0.9em">def info(name, age):     # name, age are positional parameters
+    print(name, age)
+info("Riya", 17)         # matched by position: name="Riya", age=17
+
+def greet(name, msg="Hi"):   # msg has a default value
+    print(msg, name)
+greet("Aman")            # uses default: prints "Hi Aman"
+greet("Aman", "Hello")   # overrides default: prints "Hello Aman"</pre></p><p>Positional parameters are matched to arguments strictly by their ORDER in the function call, while default parameters are assigned a value in the function definition itself and use that default automatically whenever the caller does not supply a corresponding argument.</p><div class="answer">Positional parameters are matched by order (as with name/age above); default parameters (like msg="Hi") are used automatically when the caller omits that argument</div></div>
+</div><div class="question-card" id="q3">
+<div class="q-meta"><span class="q-num">Q3</span><span>Short Answer</span><span class="marks">2 Marks</span></div>
+<div class="q-text">Write a function that returns both the sum and product of two numbers, and explain what Python returns in such a case.</div>
+<button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
+<div class="solution-box"><h5>✅ Solution</h5><p><pre style="background:#1e1e2e;color:#d4d4dc;padding:12px;border-radius:6px;overflow-x:auto;white-space:pre;font-family:monospace;font-size:0.9em">def sum_product(a, b):
+    return a + b, a * b
+
+result = sum_product(4, 5)
+print(result)   # Output: (9, 20)</pre></p><p>When a function's return statement lists multiple comma-separated values, Python automatically packages them together into a TUPLE, which is what the caller receives as the single returned object — here result becomes the tuple (9, 20).</p><div class="answer">Python packages multiple returned values into a tuple automatically; sum_product(4, 5) returns (9, 20)</div></div>
+</div><div class="question-card" id="q4">
+<div class="q-meta"><span class="q-num">Q4</span><span>Long Answer</span><span class="marks">4 Marks</span></div>
+<div class="q-text">Explain the concept of variable scope in Python, distinguishing global and local variables, with a code example illustrating the difference.</div>
+<button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
+<div class="solution-box"><h5>✅ Solution</h5><p>A GLOBAL variable is one defined OUTSIDE any function (typically at the top level of a script), making it accessible from anywhere in the program, including from within functions (for reading, though modifying it from inside a function requires the global keyword).</p><p>A LOCAL variable is one defined INSIDE a function, and it is accessible only WITHIN that function — it ceases to exist once the function finishes executing, and cannot be accessed from outside that function or from other functions.</p><p><pre style="background:#1e1e2e;color:#d4d4dc;padding:12px;border-radius:6px;overflow-x:auto;white-space:pre;font-family:monospace;font-size:0.9em">x = 10          # x is a global variable
+
+def show():
+    y = 5       # y is a local variable, exists only inside show()
+    print(x, y) # can read global x here
+
+show()          # Output: 10 5
+print(y)        # Error: NameError, y is not defined outside show()</pre></p><p>This example shows that the global variable x can be freely read inside the function show(), but the local variable y, created inside show(), cannot be accessed once outside that function's scope — attempting to print(y) outside the function raises a NameError.</p><div class="answer">Global variables (defined outside functions) are accessible everywhere; local variables (defined inside a function) exist only within that function and raise a NameError if accessed outside it, as the code example demonstrates</div></div>
+</div></div>
+<div class="quiz-box">
+<h2 class="sub-title">🧠 Chapter Quiz — Test Yourself</h2>
+<p class="quiz-intro">4 questions from this chapter. MCQs are checked instantly; for others, try to answer, then reveal the solution and mark yourself.</p>
+<button type="button" class="btn btn-primary quiz-start" onclick="startChapterQuiz(this)">Start Chapter Quiz</button>
+<div class="quiz-player" style="display:none"></div>
+<script type="application/json" class="quiz-data">[{"q": "Which keyword is used in Python to define a user-defined function?", "o": ["func", "def", "function", "define"], "correct": 1}, {"q": "Differentiate between positional parameters and default parameters, with a short example of each.", "sol": "<p><pre style=\"background:#1e1e2e;color:#d4d4dc;padding:12px;border-radius:6px;overflow-x:auto;white-space:pre;font-family:monospace;font-size:0.9em\">def info(name, age):     # name, age are positional parameters\n    print(name, age)\ninfo(\"Riya\", 17)         # matched by position: name=\"Riya\", age=17\n\ndef greet(name, msg=\"Hi\"):   # msg has a default value\n    print(msg, name)\ngreet(\"Aman\")            # uses default: prints \"Hi Aman\"\ngreet(\"Aman\", \"Hello\")   # overrides default: prints \"Hello Aman\"</pre></p><p>Positional parameters are matched to arguments strictly by their ORDER in the function call, while default parameters are assigned a value in the function definition itself and use that default automatically whenever the caller does not supply a corresponding argument.</p><p><b>Answer:</b> Positional parameters are matched by order (as with name/age above); default parameters (like msg=\"Hi\") are used automatically when the caller omits that argument</p>"}, {"q": "Write a function that returns both the sum and product of two numbers, and explain what Python returns in such a case.", "sol": "<p><pre style=\"background:#1e1e2e;color:#d4d4dc;padding:12px;border-radius:6px;overflow-x:auto;white-space:pre;font-family:monospace;font-size:0.9em\">def sum_product(a, b):\n    return a + b, a * b\n\nresult = sum_product(4, 5)\nprint(result)   # Output: (9, 20)</pre></p><p>When a function's return statement lists multiple comma-separated values, Python automatically packages them together into a TUPLE, which is what the caller receives as the single returned object — here result becomes the tuple (9, 20).</p><p><b>Answer:</b> Python packages multiple returned values into a tuple automatically; sum_product(4, 5) returns (9, 20)</p>"}, {"q": "Explain the concept of variable scope in Python, distinguishing global and local variables, with a code example illustrating the difference.", "sol": "<p>A GLOBAL variable is one defined OUTSIDE any function (typically at the top level of a script), making it accessible from anywhere in the program, including from within functions (for reading, though modifying it from inside a function requires the global keyword).</p><p>A LOCAL variable is one defined INSIDE a function, and it is accessible only WITHIN that function — it ceases to exist once the function finishes executing, and cannot be accessed from outside that function or from other functions.</p><p><pre style=\"background:#1e1e2e;color:#d4d4dc;padding:12px;border-radius:6px;overflow-x:auto;white-space:pre;font-family:monospace;font-size:0.9em\">x = 10          # x is a global variable\n\ndef show():\n    y = 5       # y is a local variable, exists only inside show()\n    print(x, y) # can read global x here\n\nshow()          # Output: 10 5\nprint(y)        # Error: NameError, y is not defined outside show()</pre></p><p>This example shows that the global variable x can be freely read inside the function show(), but the local variable y, created inside show(), cannot be accessed once outside that function's scope — attempting to print(y) outside the function raises a NameError.</p><p><b>Answer:</b> Global variables (defined outside functions) are accessible everywhere; local variables (defined inside a function) exist only within that function and raise a NameError if accessed outside it, as the code example demonstrates</p>"}]</script>
+</div>
+<div class="pager"><span></span><a href="exception-handling.html" class="pager-btn">Exception Handling →</a></div>
+<p class="note"><a href="../computerscience12.html">← All Computer Science chapters</a> · <a href="../previous-year-papers.html">Official CBSE previous year papers</a></p>
+</div></section>
+<footer class="footer"><div class="container">
+<div class="footer-grid">
+<div><div class="logo footer-logo"><span class="logo-icon">📚</span><span class="logo-text">Exam<span class="accent">Solves</span></span></div>
+<p class="footer-text">Free chapter-wise notes and solved board-pattern questions for CBSE students.</p></div>
+<div><h4>Class 10</h4><ul class="footer-links">
+<li><a href="../../class10/maths.html">Mathematics</a></li><li><a href="../../class10/science.html">Science</a></li>
+<li><a href="../../class10/social.html">Social Science</a></li><li><a href="../../class10/english.html">English</a></li>
+<li><a href="../../class10/hindi.html">Hindi</a></li></ul></div>
+<div><h4>Resources</h4><ul class="footer-links">
+<li><a href="../../past-year-papers.html">Previous Year Papers</a></li><li><a href="../../class12.html">Class 12 — all subjects</a></li><li><a href="../../sample-papers.html">Solved Sample Papers 2026-27</a></li></ul></div>
+<div><h4>ExamSolves</h4><ul class="footer-links">
+<li><a href="../../about.html">About Us</a></li><li><a href="../../contact.html">Contact</a></li>
+<li><a href="../../privacy-policy.html">Privacy Policy</a></li><li><a href="../../disclaimer.html">Disclaimer</a></li></ul></div>
+</div>
+<div class="footer-bottom"><p>© 2026 ExamSolves.in · Practice questions follow the CBSE board pattern. Not affiliated with CBSE or NCERT.</p></div>
+</div></footer>
+<script src="../../script.js"></script>
+</body>
+</html>

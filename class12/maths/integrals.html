@@ -14,15 +14,16 @@
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../style.css">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://examsolves.in/index.html"}, {"@type": "ListItem", "position": 2, "name": "Class 12", "item": "https://examsolves.in/class12.html"}, {"@type": "ListItem", "position": 3, "name": "Mathematics", "item": "https://examsolves.in/class12/maths.html"}, {"@type": "ListItem", "position": 4, "name": "Ch 7"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Integrals – Class 12 Mathematics", "description": "CBSE Class 12 Mathematics Chapter 7 Integrals: key points and 10 board-pattern questions with step-by-step solutions.", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://examsolves.in/class12/maths/integrals.html"}, "author": {"@type": "Organization", "name": "ExamSolves", "url": "https://examsolves.in"}, "publisher": {"@type": "Organization", "name": "ExamSolves", "url": "https://examsolves.in"}, "articleSection": "Mathematics"}</script>
 </head>
 <body data-root="../../">
 <header class="header"><div class="container">
 <a href="../../index.html" class="logo"><span class="logo-icon">📚</span><span class="logo-text">Exam<span class="accent">Solves</span></span></a>
-<nav class="nav"><a href="../../index.html" class="nav-link">Home</a><a href="../../class10.html" class="nav-link">Class 10</a><a href="../../class12.html" class="nav-link active">Class 12</a><a href="../../class10/previous-year-papers.html" class="nav-link">Past Papers</a></nav>
+<nav class="nav"><a href="../../index.html" class="nav-link">Home</a><a href="../../class10.html" class="nav-link">Class 10</a><a href="../../class12.html" class="nav-link active">Class 12</a><a href="../../past-year-papers.html" class="nav-link">Past Papers</a></nav>
 <div class="search-wrap"><input id="siteSearch" class="search-input" type="search" placeholder="Search chapters…" aria-label="Search chapters" autocomplete="off"><div id="searchResults" class="search-results"></div></div>
 <button class="menu-btn" onclick="toggleMenu()" aria-label="Menu">☰</button>
 </div></header>
-<div class="mobile-menu" id="mobileMenu"><a href="../../index.html">🏠 Home</a><a href="../../class10.html">📗 Class 10</a><a href="../../class12.html">📘 Class 12</a><a href="../../class10/previous-year-papers.html">📄 Past Papers</a></div>
+<div class="mobile-menu" id="mobileMenu"><a href="../../index.html">🏠 Home</a><a href="../../class10.html">📗 Class 10</a><a href="../../class12.html">📘 Class 12</a><a href="../../past-year-papers.html">📄 Past Papers</a></div>
 <div class="page-hero purple"><div class="container"><div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../class12.html">Class 12</a> › <a href="../../class12/maths.html">Mathematics</a> › Ch 7</div><h1>Chapter 7: Integrals <small>(Calculus)</small></h1><p>CBSE Class 12 Mathematics · key points + 10 solved questions</p></div></div><section class="section"><div class="container narrow">
 <div class="key-points"><h2>📝 Key Points</h2><ul><li>∫xⁿ dx = xⁿ⁺¹/(n + 1) + C (n ≠ −1); ∫dx/(x² + a²) = (1/a) tan⁻¹(x/a) + C.</li><li>Integration by parts: ∫u v dx = u∫v dx − ∫(u′∫v dx) dx.</li><li>∫eˣ[f(x) + f′(x)] dx = eˣ f(x) + C.</li><li>Property: ∫₀ᵃ f(x) dx = ∫₀ᵃ f(a − x) dx.</li></ul></div>
 <div class="q-toolbar"><h2 class="sub-title">✍️ Practice Questions (Board Pattern)</h2><button class="btn-ghost" onclick="toggleAll(this)">Show all solutions</button></div>
@@ -77,8 +78,15 @@
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>|x| is even: 2∫₀¹ x dx = 2 × ½</p><div class="answer">1</div></div>
 </div></div>
+<div class="quiz-box">
+<h2 class="sub-title">🧠 Chapter Quiz — Test Yourself</h2>
+<p class="quiz-intro">10 questions from this chapter. MCQs are checked instantly; for others, try to answer, then reveal the solution and mark yourself.</p>
+<button type="button" class="btn btn-primary quiz-start" onclick="startChapterQuiz(this)">Start Chapter Quiz</button>
+<div class="quiz-player" style="display:none"></div>
+<script type="application/json" class="quiz-data">[{"q": "∫₀<sup>π/2</sup> sin x dx equals:", "o": ["0", "1", "2", "π/2"], "correct": 1}, {"q": "Evaluate ∫eˣ(sin x + cos x) dx.", "sol": "<p>Here f(x) = sin x, f′(x) = cos x</p><p>∫eˣ[f + f′] dx = eˣ f(x) + C</p><p><b>Answer:</b> eˣ sin x + C</p>"}, {"q": "Evaluate ∫₀¹ x eˣ dx.", "sol": "<p>By parts: [x eˣ − eˣ] from 0 to 1 = (e − e) − (0 − 1)</p><p><b>Answer:</b> 1</p>"}, {"q": "Evaluate ∫x log x dx.", "sol": "<p>By parts with u = log x, v = x: (x²/2) log x − ∫(1/x)(x²/2) dx</p><p><b>Answer:</b> (x²/2) log x − x²/4 + C</p>"}, {"q": "Evaluate ∫₀<sup>π/2</sup> sin x / (sin x + cos x) dx.", "sol": "<p>Let I be the integral. Using f(a − x): I = ∫₀<sup>π/2</sup> cos x / (cos x + sin x) dx</p><p>Adding: 2I = ∫₀<sup>π/2</sup> 1 dx = π/2</p><p><b>Answer:</b> I = π/4</p>"}, {"q": "∫ 1/x dx equals:", "o": ["x", "log|x| + C", "1/x² + C", "eˣ + C"], "correct": 1}, {"q": "Evaluate ∫ (2x + 3)⁵ dx.", "sol": "<p>Let t = 2x + 3, dt = 2 dx</p><p><b>Answer:</b> (2x + 3)⁶/12 + C</p>"}, {"q": "Evaluate ∫₀<sup>π/4</sup> sec²x dx.", "sol": "<p>[tan x] from 0 to π/4 = 1 − 0</p><p><b>Answer:</b> 1</p>"}, {"q": "Evaluate ∫ 1/(x² − 1) dx.", "sol": "<p>1/(x² − 1) = ½[1/(x − 1) − 1/(x + 1)]</p><p><b>Answer:</b> ½ log|(x − 1)/(x + 1)| + C</p>"}, {"q": "Evaluate ∫₋₁¹ |x| dx.", "sol": "<p>|x| is even: 2∫₀¹ x dx = 2 × ½</p><p><b>Answer:</b> 1</p>"}]</script>
+</div>
 <div class="pager"><a href="application-of-derivatives.html" class="pager-btn">← Application of Derivatives</a><a href="application-of-integrals.html" class="pager-btn">Application of Integrals →</a></div>
-<p class="note"><a href="../maths.html">← All Mathematics chapters</a></p>
+<p class="note"><a href="../maths.html">← All Mathematics chapters</a> · <a href="../previous-year-papers.html">Official CBSE previous year papers</a></p>
 </div></section>
 <footer class="footer"><div class="container">
 <div class="footer-grid">
@@ -89,7 +97,7 @@
 <li><a href="../../class10/social.html">Social Science</a></li><li><a href="../../class10/english.html">English</a></li>
 <li><a href="../../class10/hindi.html">Hindi</a></li></ul></div>
 <div><h4>Resources</h4><ul class="footer-links">
-<li><a href="../../class10/previous-year-papers.html">Previous Year Papers</a></li><li><a href="../../class12.html">Class 12 — all subjects</a></li><li><a href="../../sample-papers.html">Solved Sample Papers 2026-27</a></li></ul></div>
+<li><a href="../../past-year-papers.html">Previous Year Papers</a></li><li><a href="../../class12.html">Class 12 — all subjects</a></li><li><a href="../../sample-papers.html">Solved Sample Papers 2026-27</a></li></ul></div>
 <div><h4>ExamSolves</h4><ul class="footer-links">
 <li><a href="../../about.html">About Us</a></li><li><a href="../../contact.html">Contact</a></li>
 <li><a href="../../privacy-policy.html">Privacy Policy</a></li><li><a href="../../disclaimer.html">Disclaimer</a></li></ul></div>

@@ -14,15 +14,16 @@
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../style.css">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://examsolves.in/index.html"}, {"@type": "ListItem", "position": 2, "name": "Class 12", "item": "https://examsolves.in/class12.html"}, {"@type": "ListItem", "position": 3, "name": "Mathematics", "item": "https://examsolves.in/class12/maths.html"}, {"@type": "ListItem", "position": 4, "name": "Ch 1"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Relations and Functions – Class 12 Mathematics", "description": "CBSE Class 12 Mathematics Chapter 1 Relations and Functions: key points and 8 board-pattern questions with step-by-step solutions.", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://examsolves.in/class12/maths/relations-and-functions.html"}, "author": {"@type": "Organization", "name": "ExamSolves", "url": "https://examsolves.in"}, "publisher": {"@type": "Organization", "name": "ExamSolves", "url": "https://examsolves.in"}, "articleSection": "Mathematics"}</script>
 </head>
 <body data-root="../../">
 <header class="header"><div class="container">
 <a href="../../index.html" class="logo"><span class="logo-icon">📚</span><span class="logo-text">Exam<span class="accent">Solves</span></span></a>
-<nav class="nav"><a href="../../index.html" class="nav-link">Home</a><a href="../../class10.html" class="nav-link">Class 10</a><a href="../../class12.html" class="nav-link active">Class 12</a><a href="../../class10/previous-year-papers.html" class="nav-link">Past Papers</a></nav>
+<nav class="nav"><a href="../../index.html" class="nav-link">Home</a><a href="../../class10.html" class="nav-link">Class 10</a><a href="../../class12.html" class="nav-link active">Class 12</a><a href="../../past-year-papers.html" class="nav-link">Past Papers</a></nav>
 <div class="search-wrap"><input id="siteSearch" class="search-input" type="search" placeholder="Search chapters…" aria-label="Search chapters" autocomplete="off"><div id="searchResults" class="search-results"></div></div>
 <button class="menu-btn" onclick="toggleMenu()" aria-label="Menu">☰</button>
 </div></header>
-<div class="mobile-menu" id="mobileMenu"><a href="../../index.html">🏠 Home</a><a href="../../class10.html">📗 Class 10</a><a href="../../class12.html">📘 Class 12</a><a href="../../class10/previous-year-papers.html">📄 Past Papers</a></div>
+<div class="mobile-menu" id="mobileMenu"><a href="../../index.html">🏠 Home</a><a href="../../class10.html">📗 Class 10</a><a href="../../class12.html">📘 Class 12</a><a href="../../past-year-papers.html">📄 Past Papers</a></div>
 <div class="page-hero purple"><div class="container"><div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../class12.html">Class 12</a> › <a href="../../class12/maths.html">Mathematics</a> › Ch 1</div><h1>Chapter 1: Relations and Functions <small>(Relations, Functions & Algebra)</small></h1><p>CBSE Class 12 Mathematics · key points + 8 solved questions</p></div></div><section class="section"><div class="container narrow">
 <div class="key-points"><h2>📝 Key Points</h2><ul><li>A relation is <b>reflexive</b> (aRa), <b>symmetric</b> (aRb ⇒ bRa), <b>transitive</b> (aRb, bRc ⇒ aRc); all three ⇒ equivalence relation.</li><li>A function is <b>one-one</b> if f(a) = f(b) ⇒ a = b, and <b>onto</b> if its range equals the codomain; both ⇒ bijective (invertible).</li><li>Number of relations on a set with n elements = 2<sup>n²</sup>.</li><li>Composition: (f∘g)(x) = f(g(x)); in general f∘g ≠ g∘f.</li></ul></div>
 <div class="q-toolbar"><h2 class="sub-title">✍️ Practice Questions (Board Pattern)</h2><button class="btn-ghost" onclick="toggleAll(this)">Show all solutions</button></div>
@@ -67,8 +68,15 @@
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>Reflexive: |a − a| = 0, even.</p><p>Symmetric: |a − b| = |b − a|.</p><p>Transitive: if a − b and b − c are even, a − c = (a − b) + (b − c) is even.</p><div class="answer">Equivalence relation; classes {1, 3, 5} and {2, 4}</div></div>
 </div></div>
+<div class="quiz-box">
+<h2 class="sub-title">🧠 Chapter Quiz — Test Yourself</h2>
+<p class="quiz-intro">8 questions from this chapter. MCQs are checked instantly; for others, try to answer, then reveal the solution and mark yourself.</p>
+<button type="button" class="btn btn-primary quiz-start" onclick="startChapterQuiz(this)">Start Chapter Quiz</button>
+<div class="quiz-player" style="display:none"></div>
+<script type="application/json" class="quiz-data">[{"q": "The number of relations on a set with 2 elements is:", "o": ["4", "8", "16", "2"], "correct": 2}, {"q": "R = {(1,1), (2,2), (3,3), (1,2)} on A = {1, 2, 3}. Is R reflexive, symmetric, transitive?", "sol": "<p>Reflexive: (1,1), (2,2), (3,3) ∈ R ✓</p><p>Not symmetric: (1,2) ∈ R but (2,1) ∉ R</p><p>Transitive: the only chains, like (1,2),(2,2) → (1,2), stay in R ✓</p><p><b>Answer:</b> Reflexive and transitive, not symmetric</p>"}, {"q": "Show that f: R → R, f(x) = 2x + 3 is a bijection.", "sol": "<p>One-one: 2a + 3 = 2b + 3 ⇒ a = b.</p><p>Onto: for any y, x = (y − 3)/2 ∈ R gives f(x) = y.</p><p><b>Answer:</b> f is one-one and onto, hence bijective</p>"}, {"q": "If f(x) = x² and g(x) = x + 1, find f∘g and g∘f.", "sol": "<p>(f∘g)(x) = f(x + 1) = (x + 1)²</p><p>(g∘f)(x) = g(x²) = x² + 1</p><p><b>Answer:</b> (x + 1)² and x² + 1 (not equal)</p>"}, {"q": "The number of bijective functions from a set with 3 elements to itself is:", "o": ["3", "6", "9", "27"], "correct": 1}, {"q": "Check whether R = {(a, b) : a ≤ b} on the set of real numbers is symmetric.", "sol": "<p>(1, 2) ∈ R since 1 ≤ 2, but (2, 1) ∉ R since 2 > 1.</p><p><b>Answer:</b> Not symmetric</p>"}, {"q": "Show that f: N → N, f(x) = x² is one-one but not onto.", "sol": "<p>f(a) = f(b) ⇒ a² = b² ⇒ a = b (as a, b > 0), so one-one.</p><p>2 has no pre-image in N, so not onto.</p><p><b>Answer:</b> One-one, not onto</p>"}, {"q": "Show that R = {(a, b) : |a − b| is even} on A = {1, 2, 3, 4, 5} is an equivalence relation.", "sol": "<p>Reflexive: |a − a| = 0, even.</p><p>Symmetric: |a − b| = |b − a|.</p><p>Transitive: if a − b and b − c are even, a − c = (a − b) + (b − c) is even.</p><p><b>Answer:</b> Equivalence relation; classes {1, 3, 5} and {2, 4}</p>"}]</script>
+</div>
 <div class="pager"><span></span><a href="inverse-trigonometric-functions.html" class="pager-btn">Inverse Trigonometric Functions →</a></div>
-<p class="note"><a href="../maths.html">← All Mathematics chapters</a></p>
+<p class="note"><a href="../maths.html">← All Mathematics chapters</a> · <a href="../previous-year-papers.html">Official CBSE previous year papers</a></p>
 </div></section>
 <footer class="footer"><div class="container">
 <div class="footer-grid">
@@ -79,7 +87,7 @@
 <li><a href="../../class10/social.html">Social Science</a></li><li><a href="../../class10/english.html">English</a></li>
 <li><a href="../../class10/hindi.html">Hindi</a></li></ul></div>
 <div><h4>Resources</h4><ul class="footer-links">
-<li><a href="../../class10/previous-year-papers.html">Previous Year Papers</a></li><li><a href="../../class12.html">Class 12 — all subjects</a></li><li><a href="../../sample-papers.html">Solved Sample Papers 2026-27</a></li></ul></div>
+<li><a href="../../past-year-papers.html">Previous Year Papers</a></li><li><a href="../../class12.html">Class 12 — all subjects</a></li><li><a href="../../sample-papers.html">Solved Sample Papers 2026-27</a></li></ul></div>
 <div><h4>ExamSolves</h4><ul class="footer-links">
 <li><a href="../../about.html">About Us</a></li><li><a href="../../contact.html">Contact</a></li>
 <li><a href="../../privacy-policy.html">Privacy Policy</a></li><li><a href="../../disclaimer.html">Disclaimer</a></li></ul></div>

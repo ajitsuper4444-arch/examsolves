@@ -221,7 +221,29 @@ body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--b
   .prose { padding: 20px; }
 }
 @media print {
-  .header, .mobile-menu, .footer, .solution-toggle, .btn-ghost, .pager, .cta-banner { display: none !important; }
+  .header, .mobile-menu, .footer, .solution-toggle, .btn-ghost, .pager, .cta-banner, .quiz-box { display: none !important; }
   .solution-box { display: block !important; }
   .page-hero { background: none !important; color: #000; padding: 0; }
 }
+
+/* ===== Chapter-end quiz ===== */
+.quiz-box { background: var(--white); border: 1px solid var(--border); border-radius: 12px; padding: 24px; margin-top: 28px; box-shadow: var(--shadow); }
+.quiz-intro { color: var(--text-light); font-size: 14px; margin-bottom: 16px; }
+.quiz-player { margin-top: 16px; }
+.quiz-progress { font-size: 13px; font-weight: 700; color: var(--primary); text-transform: uppercase; letter-spacing: .03em; margin-bottom: 10px; }
+.quiz-q-text { font-size: 16px; font-weight: 600; color: var(--text); line-height: 1.6; margin-bottom: 14px; }
+.quiz-opts { display: flex; flex-direction: column; gap: 8px; margin-bottom: 14px; }
+.quiz-opt { display: flex; align-items: flex-start; gap: 10px; padding: 10px 14px; border: 1px solid var(--border); border-radius: 8px; cursor: pointer; font-size: 14px; line-height: 1.5; transition: background .15s, border-color .15s; }
+.quiz-opt:hover { background: #eff6ff; }
+.quiz-opt input { margin-top: 3px; accent-color: var(--primary); }
+.quiz-opt.opt-correct { background: #dcfce7; border-color: var(--success); }
+.quiz-opt.opt-wrong { background: #fee2e2; border-color: #ef4444; }
+.quiz-feedback { margin-top: 12px; font-size: 14px; }
+.feedback-correct { color: var(--success); font-weight: 700; }
+.feedback-wrong { color: #ef4444; font-weight: 700; }
+.quiz-answer { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 8px; padding: 14px; font-size: 14px; line-height: 1.7; color: var(--text); }
+.quiz-answer p { margin-bottom: 6px; }
+.quiz-selfmark { margin-top: 12px; display: flex; gap: 10px; flex-wrap: wrap; }
+.quiz-nav { margin-top: 16px; }
+.quiz-score { text-align: center; padding: 20px 0; }
+.quiz-score h3 { font-size: 22px; color: var(--primary); margin-bottom: 16px; }
