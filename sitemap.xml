@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://examsolves.in/about.html</loc></url>
   <url><loc>https://examsolves.in/class10.html</loc></url>
   <url><loc>https://examsolves.in/class10/english.html</loc></url>
   <url><loc>https://examsolves.in/class10/english/a-letter-to-god.html</loc></url>
@@ -99,12 +100,12 @@
   <url><loc>https://examsolves.in/class10/social/sectors-of-the-indian-economy.html</loc></url>
   <url><loc>https://examsolves.in/class10/social/water-resources.html</loc></url>
   <url><loc>https://examsolves.in/class12.html</loc></url>
-  <url><loc>https://examsolves.in/class12/accounts.html</loc></url>
-  <url><loc>https://examsolves.in/class12/biology.html</loc></url>
-  <url><loc>https://examsolves.in/class12/bst.html</loc></url>
-  <url><loc>https://examsolves.in/class12/chemistry.html</loc></url>
-  <url><loc>https://examsolves.in/class12/economics.html</loc></url>
-  <url><loc>https://examsolves.in/class12/maths.html</loc></url>
   <url><loc>https://examsolves.in/class12/physics.html</loc></url>
+  <url><loc>https://examsolves.in/class12/physics/current-electricity.html</loc></url>
+  <url><loc>https://examsolves.in/class12/physics/electric-charges-and-fields.html</loc></url>
+  <url><loc>https://examsolves.in/class12/physics/ray-optics.html</loc></url>
+  <url><loc>https://examsolves.in/contact.html</loc></url>
+  <url><loc>https://examsolves.in/disclaimer.html</loc></url>
   <url><loc>https://examsolves.in/</loc></url>
+  <url><loc>https://examsolves.in/privacy-policy.html</loc></url>
 </urlset>

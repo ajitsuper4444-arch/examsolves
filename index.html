@@ -1,212 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="ExamSolves - Free CBSE Class 10 and 12 chapter-wise notes, board-pattern questions with step-by-step solutions, and official previous year papers.">
-    <meta name="keywords" content="CBSE PYQ, Previous Year Questions, Class 10, Class 12, CBSE Solutions, Sample Papers, Board Exam 2027">
-    <title>ExamSolves - Free CBSE PYQ Papers with Solutions | Class 10 & 12</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ExamSolves – Free CBSE Class 10 Notes &amp; Solved Questions</title>
+<meta name="description" content="Free CBSE Class 10 key points and 469 step-by-step solved board-pattern questions for Maths, Science, Social Science, English and Hindi, plus official previous year papers.">
+<link rel="canonical" href="https://examsolves.in/">
+<meta property="og:title" content="ExamSolves – Free CBSE Class 10 Notes &amp; Solved Questions">
+<meta property="og:description" content="Free CBSE Class 10 key points and 469 step-by-step solved board-pattern questions for Maths, Science, Social Science, English and Hindi, plus official previous year papers.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://examsolves.in/">
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
-<body>
-
-<!-- HEADER -->
-<header class="header">
-    <div class="container">
-        <div class="logo">
-            <span class="logo-icon">📚</span>
-            <span class="logo-text">Exam<span class="accent">Solves</span></span>
-        </div>
-        <nav class="nav">
-            <a href="index.html" class="nav-link active">Home</a>
-            <a href="class10.html" class="nav-link">Class 10</a>
-            <a href="class12.html" class="nav-link">Class 12</a>
-            <a href="#about" class="nav-link">About</a>
-        </nav>
-        <button class="menu-btn" onclick="toggleMenu()">☰</button>
-    </div>
-</header>
-
-<!-- MOBILE MENU -->
-<div class="mobile-menu" id="mobileMenu">
-    <a href="index.html">🏠 Home</a>
-    <a href="class10.html">📗 Class 10</a>
-    <a href="class12.html">📘 Class 12</a>
+<body data-root="">
+<header class="header"><div class="container">
+<a href="index.html" class="logo"><span class="logo-icon">📚</span><span class="logo-text">Exam<span class="accent">Solves</span></span></a>
+<nav class="nav"><a href="index.html" class="nav-link active">Home</a><a href="class10.html" class="nav-link">Class 10</a><a href="class12.html" class="nav-link">Class 12</a><a href="class10/previous-year-papers.html" class="nav-link">Past Papers</a></nav>
+<div class="search-wrap"><input id="siteSearch" class="search-input" type="search" placeholder="Search chapters…" aria-label="Search chapters" autocomplete="off"><div id="searchResults" class="search-results"></div></div>
+<button class="menu-btn" onclick="toggleMenu()" aria-label="Menu">☰</button>
+</div></header>
+<div class="mobile-menu" id="mobileMenu"><a href="index.html">🏠 Home</a><a href="class10.html">📗 Class 10</a><a href="class12.html">📘 Class 12</a><a href="class10/previous-year-papers.html">📄 Past Papers</a></div>
+<section class="hero"><div class="container">
+<div class="hero-badge">🎯 CBSE Board Exam 2027 preparation</div>
+<h1 class="hero-title">Score more in <span class="accent">CBSE Class 10</span><br>— chapter by chapter</h1>
+<p class="hero-sub">Key points and step-by-step solved questions for every chapter. 100% free, no login.</p>
+<div class="hero-search"><input id="heroSearch" class="search-input big" type="search" placeholder="Search a chapter, e.g. Quadratic Equations" aria-label="Search chapters" autocomplete="off"><div id="heroResults" class="search-results"></div></div>
+<div class="hero-stats">
+<div class="stat"><strong>469</strong><span>Solved Questions</span></div>
+<div class="stat"><strong>91</strong><span>Chapters</span></div>
+<div class="stat"><strong>5</strong><span>Subjects</span></div>
+<div class="stat"><strong>100%</strong><span>Free</span></div>
+</div></div></section>
+<section class="section"><div class="container">
+<h2 class="section-title">📗 Class 10 — pick a subject</h2>
+<div class="subject-grid"><a href="class10/maths.html" class="subject-card"><span class="subj-icon">🔢</span><h4>Mathematics</h4><p>14 chapters</p><span class="tag">124 solved Qs</span></a><a href="class10/science.html" class="subject-card"><span class="subj-icon">⚗️</span><h4>Science</h4><p>13 chapters</p><span class="tag">111 solved Qs</span></a><a href="class10/social.html" class="subject-card"><span class="subj-icon">🌍</span><h4>Social Science</h4><p>21 chapters</p><span class="tag">111 solved Qs</span></a><a href="class10/english.html" class="subject-card"><span class="subj-icon">📖</span><h4>English</h4><p>28 chapters</p><span class="tag">82 solved Qs</span></a><a href="class10/hindi.html" class="subject-card"><span class="subj-icon">🇮🇳</span><h4>Hindi</h4><p>15 chapters</p><span class="tag">41 solved Qs</span></a><a href="class10/previous-year-papers.html" class="subject-card"><span class="subj-icon">📄</span><h4>Previous Year Papers</h4><p>Official CBSE papers 2019–2026</p><span class="tag">Official</span></a></div>
+</div></section>
+<section class="section bg-light"><div class="container">
+<h2 class="section-title">How to use ExamSolves</h2>
+<div class="features-grid">
+<div class="feature"><div class="feat-icon">1️⃣</div><h4>Read the key points</h4><p>Every chapter starts with the formulas, facts and definitions you must know.</p></div>
+<div class="feature"><div class="feat-icon">2️⃣</div><h4>Try before you peek</h4><p>Attempt each question yourself, then open the step-by-step solution to check.</p></div>
+<div class="feature"><div class="feat-icon">3️⃣</div><h4>Finish with real papers</h4><p>Solve official CBSE previous year papers under a 3-hour timer.</p></div>
+</div></div></section>
+<section class="section"><div class="container">
+<h2 class="section-title">Why students use ExamSolves</h2>
+<div class="features-grid">
+<div class="feature"><div class="feat-icon">✅</div><h4>100% free</h4><p>No subscription, no login, no app to install.</p></div>
+<div class="feature"><div class="feat-icon">📝</div><h4>Step-by-step solutions</h4><p>Every answer is worked out the way examiners expect.</p></div>
+<div class="feature"><div class="feat-icon">📱</div><h4>Made for phones</h4><p>Fast pages that work well even on slow mobile data.</p></div>
+<div class="feature"><div class="feat-icon">🎯</div><h4>Current syllabus</h4><p>Follows the rationalised CBSE syllabus; deleted chapters are left out.</p></div>
+</div></div></section>
+<section class="cta-banner"><div class="container">
+<h2>🎯 CBSE Board Exam 2027 is coming</h2><p>One chapter a day is enough to finish a subject in two weeks.</p>
+<a href="class10/maths.html" class="btn btn-white">Start with Maths →</a>
+</div></section>
+<footer class="footer"><div class="container">
+<div class="footer-grid">
+<div><div class="logo footer-logo"><span class="logo-icon">📚</span><span class="logo-text">Exam<span class="accent">Solves</span></span></div>
+<p class="footer-text">Free chapter-wise notes and solved board-pattern questions for CBSE students.</p></div>
+<div><h4>Class 10</h4><ul class="footer-links">
+<li><a href="class10/maths.html">Mathematics</a></li><li><a href="class10/science.html">Science</a></li>
+<li><a href="class10/social.html">Social Science</a></li><li><a href="class10/english.html">English</a></li>
+<li><a href="class10/hindi.html">Hindi</a></li></ul></div>
+<div><h4>Resources</h4><ul class="footer-links">
+<li><a href="class10/previous-year-papers.html">Previous Year Papers</a></li><li><a href="class12.html">Class 12</a></li></ul></div>
+<div><h4>ExamSolves</h4><ul class="footer-links">
+<li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li>
+<li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="disclaimer.html">Disclaimer</a></li></ul></div>
 </div>
-
-<!-- HERO -->
-<section class="hero">
-    <div class="container">
-        <div class="hero-badge">🎯 CBSE Board Exam 2027 Preparation</div>
-        <h1 class="hero-title">Free CBSE <span class="accent">Previous Year</span><br>Question Papers</h1>
-        <p class="hero-sub">With Complete Step-by-Step Solutions · Class 10 & 12 · All Subjects</p>
-        <div class="hero-btns">
-            <a href="class10.html" class="btn btn-primary">Class 10 Papers →</a>
-            <a href="class12.html" class="btn btn-secondary">Class 12 Papers →</a>
-        </div>
-        <div class="hero-stats">
-            <div class="stat"><strong>341</strong><span>Solved Questions</span></div>
-            <div class="stat"><strong>91</strong><span>Chapters</span></div>
-            <div class="stat"><strong>Official</strong><span>CBSE Papers</span></div>
-            <div class="stat"><strong>100%</strong><span>Free</span></div>
-        </div>
-    </div>
-</section>
-
-<!-- QUICK ACCESS -->
-<section class="section">
-    <div class="container">
-        <h2 class="section-title">📚 Choose Your Class</h2>
-        <div class="class-cards">
-            <a href="class10.html" class="class-card">
-                <div class="card-icon">📗</div>
-                <h3>Class 10</h3>
-                <p>Maths, Science, Social Science, English, Hindi</p>
-                <div class="card-stats">
-                    <span>5 Subjects</span>
-                    <span>91 Chapters</span>
-                </div>
-                <div class="btn btn-card">Start Preparing →</div>
-            </a>
-            <a href="class12.html" class="class-card">
-                <div class="card-icon">📘</div>
-                <h3>Class 12</h3>
-                <p>Physics, Chemistry, Maths, Biology, Accounts, Economics</p>
-                <div class="card-stats">
-                    <span>8+ Subjects</span>
-                    <span>Growing</span>
-                </div>
-                <div class="btn btn-card">Start Preparing →</div>
-            </a>
-        </div>
-    </div>
-</section>
-
-<!-- SUBJECTS CLASS 10 -->
-<section class="section bg-light">
-    <div class="container">
-        <h2 class="section-title">Class 10 — All Subjects</h2>
-        <div class="subject-grid">
-            <a href="class10/maths.html" class="subject-card">
-                <span class="subj-icon">🔢</span>
-                <h4>Mathematics</h4>
-                <p>Algebra, Geometry, Trigonometry, Statistics</p>
-                <span class="tag">PYQ + Solutions</span>
-            </a>
-            <a href="class10/science.html" class="subject-card">
-                <span class="subj-icon">⚗️</span>
-                <h4>Science</h4>
-                <p>Physics, Chemistry, Biology chapters</p>
-                <span class="tag">PYQ + Solutions</span>
-            </a>
-            <a href="class10/social.html" class="subject-card">
-                <span class="subj-icon">🌍</span>
-                <h4>Social Science</h4>
-                <p>History, Geography, Civics, Economics</p>
-                <span class="tag">PYQ + Solutions</span>
-            </a>
-            <a href="class10/english.html" class="subject-card">
-                <span class="subj-icon">📖</span>
-                <h4>English</h4>
-                <p>Reading, Writing, Grammar, Literature</p>
-                <span class="tag">PYQ + Solutions</span>
-            </a>
-            <a href="class10/hindi.html" class="subject-card">
-                <span class="subj-icon">🇮🇳</span>
-                <h4>Hindi</h4>
-                <p>Kshitij, Sparsh, Kritika chapters</p>
-                <span class="tag">PYQ + Solutions</span>
-            </a>
-        </div>
-    </div>
-</section>
-
-<!-- WHY EXAMSOLVES -->
-<section class="section">
-    <div class="container">
-        <h2 class="section-title">Why Students Love ExamSolves</h2>
-        <div class="features-grid">
-            <div class="feature">
-                <div class="feat-icon">✅</div>
-                <h4>100% Free</h4>
-                <p>All papers and solutions are completely free. No subscription, no payment.</p>
-            </div>
-            <div class="feature">
-                <div class="feat-icon">📝</div>
-                <h4>Step-by-Step Solutions</h4>
-                <p>Every answer explained in simple language that students can understand easily.</p>
-            </div>
-            <div class="feature">
-                <div class="feat-icon">📱</div>
-                <h4>Mobile Friendly</h4>
-                <p>Study on phone, tablet or laptop. Works perfectly on all devices.</p>
-            </div>
-            <div class="feature">
-                <div class="feat-icon">⚡</div>
-                <h4>Chapter-wise</h4>
-                <p>Find questions chapter by chapter. Practice exactly what you need.</p>
-            </div>
-            <div class="feature">
-                <div class="feat-icon">🏆</div>
-                <h4>CBSE Aligned</h4>
-                <p>All questions from official CBSE board exam papers.</p>
-            </div>
-            <div class="feature">
-                <div class="feat-icon">🔥</div>
-                <h4>Official Past Papers</h4>
-                <p>Direct links to real CBSE board papers from cbse.gov.in.</p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- CTA BANNER -->
-<section class="cta-banner">
-    <div class="container">
-        <h2>🎯 CBSE Board Exams 2027 are coming!</h2>
-        <p>Start practicing now with real exam questions. It's completely FREE.</p>
-        <a href="class10.html" class="btn btn-white">Start Preparing Now →</a>
-    </div>
-</section>
-
-<!-- FOOTER -->
-<footer class="footer" id="about">
-    <div class="container">
-        <div class="footer-grid">
-            <div>
-                <div class="logo" style="margin-bottom:12px">
-                    <span class="logo-icon">📚</span>
-                    <span class="logo-text" style="color:white">Exam<span class="accent">Solves</span></span>
-                </div>
-                <p style="color:#aaa;font-size:14px">Free CBSE preparation for every student in India.</p>
-            </div>
-            <div>
-                <h4 style="color:white;margin-bottom:12px">Class 10</h4>
-                <ul class="footer-links">
-                    <li><a href="class10/maths.html">Mathematics</a></li>
-                    <li><a href="class10/science.html">Science</a></li>
-                    <li><a href="class10/social.html">Social Science</a></li>
-                    <li><a href="class10/english.html">English</a></li>
-                </ul>
-            </div>
-            <div>
-                <h4 style="color:white;margin-bottom:12px">Class 12</h4>
-                <ul class="footer-links">
-                    <li><a href="class12/physics.html">Physics</a></li>
-                    <li><a href="class12/chemistry.html">Chemistry</a></li>
-                    <li><a href="class12/maths.html">Mathematics</a></li>
-                    <li><a href="class12/biology.html">Biology</a></li>
-                </ul>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>© 2026 ExamSolves.in — Free CBSE Education for All Students</p>
-        </div>
-    </div>
-</footer>
-
+<div class="footer-bottom"><p>© 2026 ExamSolves.in · Practice questions follow the CBSE board pattern. Not affiliated with CBSE or NCERT.</p></div>
+</div></footer>
 <script src="script.js"></script>
 </body>
 </html>
