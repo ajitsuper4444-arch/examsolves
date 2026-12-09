@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Differential Equations Class 12 Mathematics – Notes &amp; Solved Questions | ExamSolves</title>
-<meta name="description" content="CBSE Class 12 Mathematics Chapter 9 Differential Equations: key points and 4 board-pattern questions with step-by-step solutions.">
+<meta name="description" content="CBSE Class 12 Mathematics Chapter 9 Differential Equations: key points and 9 board-pattern questions with step-by-step solutions.">
 <link rel="canonical" href="https://examsolves.in/class12/maths/differential-equations.html">
 <meta property="og:title" content="Differential Equations Class 12 Mathematics – Notes &amp; Solved Questions | ExamSolves">
-<meta property="og:description" content="CBSE Class 12 Mathematics Chapter 9 Differential Equations: key points and 4 board-pattern questions with step-by-step solutions.">
+<meta property="og:description" content="CBSE Class 12 Mathematics Chapter 9 Differential Equations: key points and 9 board-pattern questions with step-by-step solutions.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://examsolves.in/class12/maths/differential-equations.html">
 <meta name="theme-color" content="#2563eb">
@@ -23,7 +23,7 @@
 <button class="menu-btn" onclick="toggleMenu()" aria-label="Menu">☰</button>
 </div></header>
 <div class="mobile-menu" id="mobileMenu"><a href="../../index.html">🏠 Home</a><a href="../../class10.html">📗 Class 10</a><a href="../../class12.html">📘 Class 12</a><a href="../../class10/previous-year-papers.html">📄 Past Papers</a></div>
-<div class="page-hero purple"><div class="container"><div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../class12.html">Class 12</a> › <a href="../../class12/maths.html">Mathematics</a> › Ch 9</div><h1>Chapter 9: Differential Equations <small>(Calculus)</small></h1><p>CBSE Class 12 Mathematics · key points + 4 solved questions</p></div></div><section class="section"><div class="container narrow">
+<div class="page-hero purple"><div class="container"><div class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../../class12.html">Class 12</a> › <a href="../../class12/maths.html">Mathematics</a> › Ch 9</div><h1>Chapter 9: Differential Equations <small>(Calculus)</small></h1><p>CBSE Class 12 Mathematics · key points + 9 solved questions</p></div></div><section class="section"><div class="container narrow">
 <div class="key-points"><h2>📝 Key Points</h2><ul><li><b>Order</b> = highest derivative; <b>degree</b> = power of that derivative (when polynomial in derivatives).</li><li>Variables separable: rearrange as f(y) dy = g(x) dx and integrate.</li><li>Linear: dy/dx + Py = Q, integrating factor <b>IF = e<sup>∫P dx</sup></b>; solution y × IF = ∫Q × IF dx + C.</li></ul></div>
 <div class="q-toolbar"><h2 class="sub-title">✍️ Practice Questions (Board Pattern)</h2><button class="btn-ghost" onclick="toggleAll(this)">Show all solutions</button></div>
 <div class="question-list"><div class="question-card" id="q1">
@@ -46,6 +46,31 @@
 <div class="q-text">Solve dy/dx + y = eˣ.</div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>P = 1, IF = eˣ</p><p>y eˣ = ∫e²ˣ dx = e²ˣ/2 + C</p><div class="answer">y = eˣ/2 + C e⁻ˣ</div></div>
+</div><div class="question-card" id="q5">
+<div class="q-meta"><span class="q-num">Q5</span><span>MCQ</span><span class="marks">1 Mark</span></div>
+<div class="q-text">The integrating factor of dy/dx + 2y = x is:</div><ol class="q-opts" type="a"><li>e<sup>x</sup></li><li>e<sup>2x</sup></li><li>x²</li><li>2x</li></ol>
+<button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
+<div class="solution-box"><h5>✅ Solution</h5><p>IF = e<sup>∫2 dx</sup></p><div class="answer">(b) e<sup>2x</sup></div></div>
+</div><div class="question-card" id="q6">
+<div class="q-meta"><span class="q-num">Q6</span><span>Short Answer</span><span class="marks">2 Marks</span></div>
+<div class="q-text">Find the order and degree of dy/dx + sin(dy/dx) = 0.</div>
+<button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
+<div class="solution-box"><h5>✅ Solution</h5><p>Order = 1 (highest derivative is first).</p><p>Not a polynomial in dy/dx, so degree is not defined.</p><div class="answer">Order 1; degree not defined</div></div>
+</div><div class="question-card" id="q7">
+<div class="q-meta"><span class="q-num">Q7</span><span>Short Answer</span><span class="marks">2 Marks</span></div>
+<div class="q-text">Solve dy/dx = x² (with y = 1 when x = 0).</div>
+<button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
+<div class="solution-box"><h5>✅ Solution</h5><p>y = x³/3 + C; y(0) = 1 ⇒ C = 1</p><div class="answer">y = x³/3 + 1</div></div>
+</div><div class="question-card" id="q8">
+<div class="q-meta"><span class="q-num">Q8</span><span>Long Answer</span><span class="marks">3 Marks</span></div>
+<div class="q-text">Solve x dy/dx + y = x² (x > 0).</div>
+<button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
+<div class="solution-box"><h5>✅ Solution</h5><p>dy/dx + y/x = x; IF = e<sup>log x</sup> = x</p><p>d(xy)/dx = x² ⇒ xy = x³/3 + C</p><div class="answer">y = x²/3 + C/x</div></div>
+</div><div class="question-card" id="q9">
+<div class="q-meta"><span class="q-num">Q9</span><span>Long Answer</span><span class="marks">3 Marks</span></div>
+<div class="q-text">Solve dy/dx = (1 + y²)/(1 + x²).</div>
+<button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
+<div class="solution-box"><h5>✅ Solution</h5><p>Separate: dy/(1 + y²) = dx/(1 + x²)</p><div class="answer">tan⁻¹y = tan⁻¹x + C</div></div>
 </div></div>
 <div class="pager"><a href="application-of-integrals.html" class="pager-btn">← Application of Integrals</a><a href="vector-algebra.html" class="pager-btn">Vector Algebra →</a></div>
 <p class="note"><a href="../maths.html">← All Mathematics chapters</a></p>
