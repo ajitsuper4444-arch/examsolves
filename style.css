@@ -127,6 +127,7 @@ body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--b
 .q-meta { display: flex; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
 .q-meta span { background: #eff6ff; color: var(--primary); padding: 2px 10px; border-radius: 50px; font-size: 12px; font-weight: 600; }
 .q-meta .marks { background: #fef3c7; color: #d97706; }
+.q-meta .q-tag { background: #ecfdf5; color: #059669; }
 .q-text { font-size: 15px; line-height: 1.7; margin-bottom: 16px; color: var(--text); font-weight: 500; }
 .solution-toggle { background: var(--primary); color: white; border: none; padding: 10px 20px; border-radius: 8px; font-size: 14px; font-weight: 600; cursor: pointer; transition: all 0.2s; }
 .solution-toggle:hover { background: var(--primary-dark); }
