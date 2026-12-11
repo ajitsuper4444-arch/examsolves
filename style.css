@@ -52,6 +52,10 @@ body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--b
 .stat { text-align: center; }
 .stat strong { display: block; font-size: 28px; font-weight: 800; color: white; }
 .stat span { font-size: 13px; color: rgba(255,255,255,0.75); font-weight: 500; }
+.class-picker { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin: 28px 0 36px; }
+.class-pick-btn { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.12); color: white; border: 2px solid rgba(255,255,255,0.5); padding: 14px 32px; border-radius: 12px; font-size: 18px; font-weight: 700; text-decoration: none; transition: all 0.2s; }
+.class-pick-btn:hover { background: rgba(255,255,255,0.25); transform: translateY(-2px); }
+.section-title { scroll-margin-top: 90px; }
 
 /* SECTIONS */
 .section { padding: 60px 0; }
