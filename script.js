@@ -119,14 +119,18 @@ function startChapterQuiz(btn) {
     }
     html += '<div class="quiz-feedback"></div><div class="quiz-nav"></div>';
     player.innerHTML = html;
-    if (q.o) {
-      player.querySelectorAll('.quiz-opt').forEach(function (b) {
-        b.addEventListener('click', function () { pickMCQ(q, parseInt(b.dataset.i, 10)); });
-      });
-    } else {
+    if (!q.o) {
       player.querySelector('.quiz-reveal-btn').addEventListener('click', function () { revealAns(q); });
     }
   }
+
+  // Delegated listener on the persistent player element, bound once, rather than re-attaching
+  // a listener to every freshly created option button on each render() — more reliable across
+  // browsers/devices than binding to elements that get replaced via innerHTML each question.
+  player.addEventListener('click', function (e) {
+    var b = e.target.closest('.quiz-opt');
+    if (b && !b.disabled) pickMCQ(qs[idx], parseInt(b.dataset.i, 10));
+  });
 
   function pickMCQ(q, chosen) {
     var fb = player.querySelector('.quiz-feedback');
