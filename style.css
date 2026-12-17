@@ -269,6 +269,23 @@ h1, h2, h3, h4 { font-family: var(--font-display); }
 .hero-search .search-results { right: 0; }
 @media (max-width: 860px) { .hero-search { margin: 0 auto 40px; } }
 .page-hero.purple { background: linear-gradient(120deg, #1e1b4b, #7c3aed 65%, #db2777); }
+.class-hero { padding: 56px 0; }
+.class-hero::before { content: ""; position: absolute; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, var(--c3), transparent 70%); opacity: .4; bottom: -120px; left: -60px; filter: blur(40px); pointer-events: none; }
+.class-hero .hero-inner { align-items: center; }
+.class-hero .breadcrumb { margin-bottom: 14px; }
+.class-hero .hero-badge { margin-bottom: 14px; }
+.class-hero-title { font-family: var(--font-display); font-size: clamp(28px, 4vw, 42px); font-weight: 800; margin-bottom: 10px; text-shadow: 0 4px 20px rgba(0,0,0,.2); }
+.class-hero-sub { color: rgba(255,255,255,0.9); font-size: 16px; margin-bottom: 24px; max-width: 520px; }
+.class-hero .hero-stats { gap: 12px; }
+.class-hero-icons { position: relative; flex: 0 0 240px; height: 200px; display: block; }
+.floaty-icon { position: absolute; font-size: 30px; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.35); border-radius: 18px; backdrop-filter: blur(4px); box-shadow: 0 10px 24px rgba(0,0,0,.18); animation: floaty 5s ease-in-out infinite; }
+.fi1 { top: 0; left: 20px; animation-delay: 0s; }
+.fi2 { top: 10px; right: 10px; animation-delay: .6s; }
+.fi3 { top: 100px; left: 0; animation-delay: 1.2s; }
+.fi4 { bottom: 10px; right: 0; animation-delay: 1.8s; }
+.fi5 { bottom: 0; left: 80px; animation-delay: 2.4s; }
+@keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+@media (max-width: 860px) { .class-hero-icons { display: none; } .class-hero-sub { max-width: none; } }
 .page-hero h1 small { font-size: 60%; font-weight: 600; opacity: .85; }
 .q-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin: 32px 0 12px; }
 .q-toolbar .sub-title { margin: 0; }
