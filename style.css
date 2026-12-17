@@ -224,6 +224,9 @@ h1, h2, h3, h4 { font-family: var(--font-display); }
 .pager { display: flex; justify-content: space-between; gap: 12px; margin-top: 32px; flex-wrap: wrap; }
 .pager .btn-card { text-decoration: none; font-size: 14px; }
 .note { margin-top: 20px; font-size: 14px; color: var(--text-light); }
+.diagram-box { background: var(--white); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-bottom: 24px; text-align: center; box-shadow: var(--shadow); }
+.diagram-box svg { max-width: 100%; height: auto; max-height: 260px; }
+.diagram-caption { margin-top: 10px; font-size: 13px; color: var(--text-light); font-style: italic; }
 .official-cta { background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); border: 2px solid var(--accent); border-radius: 14px; padding: 20px 24px; margin-bottom: 24px; text-align: center; box-shadow: 0 6px 20px var(--c5-soft); }
 .official-cta p { font-size: 16px; margin-bottom: 14px; color: var(--text); }
 .btn-lg { padding: 16px 32px; font-size: 17px; }
