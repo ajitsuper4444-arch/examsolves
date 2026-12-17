@@ -168,6 +168,9 @@ body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--b
 .ch-count { color: var(--success); font-size: 13px; font-weight: 600; white-space: nowrap; }
 .key-points { background: var(--white); border: 1px solid var(--border); border-left: 4px solid var(--primary); border-radius: 12px; padding: 24px; margin-bottom: 24px; }
 .key-points h2 { font-size: 20px; margin-bottom: 12px; }
+.kp-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin-bottom: 4px; }
+.kp-head h2 { margin-bottom: 0; }
+.pdf-dl { text-decoration: none; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
 .key-points ul, .key-points ol { padding-left: 20px; }
 .key-points li, .key-points p { line-height: 1.8; font-size: 15px; margin-bottom: 6px; }
 .key-points a, .note a { color: var(--primary); }
