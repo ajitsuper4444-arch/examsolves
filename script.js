@@ -9,6 +9,12 @@ function toggleSolution(btn) {
   box.classList.toggle('show');
   btn.textContent = box.classList.contains('show') ? '🔼 Hide Solution' : '✅ Show Solution';
 }
+function toggleKP(btn) {
+  var box = document.getElementById('kpBox');
+  if (!box) return;
+  var open = box.classList.toggle('kp-open');
+  btn.textContent = open ? 'Hide' : 'Show on this page';
+}
 function toggleAll(btn) {
   var open = btn.dataset.open !== '1';
   document.querySelectorAll('.solution-box').forEach(function (b) {

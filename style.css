@@ -219,6 +219,11 @@ h1, h2, h3, h4 { font-family: var(--font-display); }
 .key-points ul, .key-points ol { padding-left: 20px; }
 .key-points li, .key-points p { line-height: 1.8; font-size: 15px; margin-bottom: 6px; }
 .key-points a, .note a { color: var(--primary); font-weight: 600; }
+.kp-teaser { font-size: 14px; color: var(--text-light); margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.kp-toggle { font-size: 13px; padding: 6px 14px; }
+.kp-collapsed .kp-list { display: none; }
+.kp-collapsed.kp-open .kp-list { display: block; margin-top: 14px; }
+.kp-collapsed.kp-open .kp-teaser { display: none; }
 .sub-title { font-family: var(--font-display); font-size: 22px; font-weight: 800; margin: 32px 0 8px; color: var(--c2); }
 .q-opts { font-size: 14px; color: var(--text-light); margin-bottom: 12px; line-height: 1.8; }
 .pager { display: flex; justify-content: space-between; gap: 12px; margin-top: 32px; flex-wrap: wrap; }
