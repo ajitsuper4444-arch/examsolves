@@ -205,6 +205,14 @@ body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--b
 .q-toolbar .sub-title { margin: 0; }
 .q-section-head { font-size: 17px; font-weight: 700; margin: 28px 0 10px; padding: 8px 14px; background: #ecfdf5; color: #059669; border-radius: 8px; border-left: 4px solid #059669; }
 .q-section-head:first-child { margin-top: 10px; }
+.q-pattern-note { font-size: 13px; color: #64748b; margin: 0 0 14px; line-height: 1.6; }
+.yr-filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+.yr-filter-btn { background: #fff; border: 1px solid var(--border); color: var(--text); padding: 6px 14px; border-radius: 50px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.yr-filter-btn:hover { border-color: var(--primary); }
+.yr-filter-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+.yr-filter-btn.yr-filter-recur { border-color: #d97706; color: #d97706; }
+.yr-filter-btn.yr-filter-recur.active { background: #d97706; border-color: #d97706; color: #fff; }
+.q-meta .q-recurring { background: #fffbeb; color: #d97706; }
 .btn-ghost { background: #fff; border: 1px solid var(--primary); color: var(--primary); padding: 8px 14px; border-radius: 8px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
 .btn-ghost:hover { background: #eff6ff; }
 .q-num { background: var(--primary) !important; color: #fff !important; }

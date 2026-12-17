@@ -19,6 +19,16 @@ function toggleAll(btn) {
   btn.dataset.open = open ? '1' : '0';
   btn.textContent = open ? 'Hide all solutions' : 'Show all solutions';
 }
+function filterQs(btn, which) {
+  var bar = btn.closest('.yr-filter-bar');
+  if (bar) bar.querySelectorAll('.yr-filter-btn').forEach(function (b) { b.classList.remove('active'); });
+  btn.classList.add('active');
+  var scope = (bar && bar.closest('.question-list')) || document;
+  scope.querySelectorAll('.question-card[data-year]').forEach(function (c) {
+    var show = which === 'all' || (which === 'recurring' ? c.dataset.recurring === '1' : c.dataset.year === which);
+    c.style.display = show ? '' : 'none';
+  });
+}
 document.addEventListener('click', function (e) {
   var m = document.getElementById('mobileMenu'), b = document.querySelector('.menu-btn');
   if (m && b && !m.contains(e.target) && !b.contains(e.target)) m.classList.remove('open');
