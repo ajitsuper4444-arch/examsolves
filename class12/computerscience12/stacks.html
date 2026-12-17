@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://examsolves.in/class12/computerscience12/stacks.html">
 <meta name="theme-color" content="#2563eb">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../style.css?v=20261217104206">
+<link rel="stylesheet" href="../../style.css?v=20261217125042">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800;900&display=swap"></noscript>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://examsolves.in/index.html"}, {"@type": "ListItem", "position": 2, "name": "Class 12", "item": "https://examsolves.in/class12.html"}, {"@type": "ListItem", "position": 3, "name": "Computer Science", "item": "https://examsolves.in/class12/computerscience12.html"}, {"@type": "ListItem", "position": 4, "name": "Ch 6"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Stacks – Class 12 Computer Science", "description": "CBSE Class 12 Computer Science Chapter 6 Stacks: key points and 80 board-pattern questions with step-by-step solutions.", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://examsolves.in/class12/computerscience12/stacks.html"}, "author": {"@type": "Organization", "name": "ExamSolves", "url": "https://examsolves.in"}, "publisher": {"@type": "Organization", "name": "ExamSolves", "url": "https://examsolves.in"}, "datePublished": "2026-12-09", "dateModified": "2026-12-17", "articleSection": "Computer Science"}</script>
 </head>
@@ -37,7 +37,7 @@
 <div class="q-toolbar"><h2 class="sub-title">✍️ Questions</h2><button class="btn-ghost" onclick="toggleAll(this)">Show all solutions</button></div>
 <div class="question-list"><h3 class="q-section-head">📘 CBSE Board-Pattern Questions</h3><p class="q-pattern-note">These are written in our own words to match the topic, style and difficulty of real CBSE board questions from the year shown — not copied verbatim from any official paper.</p><div class="yr-filter-bar"><button class="yr-filter-btn active" onclick="filterQs(this,'all')">All</button><button class="yr-filter-btn" onclick="filterQs(this,'2024')">2024</button><button class="yr-filter-btn" onclick="filterQs(this,'2023')">2023</button></div><div class="question-card" id="q1" data-year="2023">
 <div class="q-meta"><span class="q-num">Q1</span><span>MCQ</span><span class="marks">1 Mark</span><span class="q-tag" title="Written to match this year's CBSE board pattern">CBSE 2023 Pattern</span></div>
-<div class="q-text">Which Python list method is used to implement the PUSH operation on a stack?</div><ol class="q-opts" type="a"><li>insert(0, x)</li><li>append(x)</li><li>remove(x)</li><li>pop(0)</li></ol>
+<div class="q-text">Which Python list method is used to implement the PUSH operation on a stack?</div><div class="q-opts-live" data-correct="1"><button type="button" class="quiz-opt" data-i="0"><span>a. insert(0, x)</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. append(x)</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. remove(x)</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. pop(0)</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>append(x) adds a new element to the end of the list, treated as the 'top' of the stack, implementing the PUSH operation efficiently.</p><div class="answer">(b) append(x)</div></div>
 </div><div class="question-card" id="q2" data-year="2024">
@@ -48,7 +48,7 @@ stack.append(10)
 stack.append(20)
 stack.append(30)
 top = stack.pop()
-print(top, stack)</div><ol class="q-opts" type="a"><li>30 [10, 20]</li><li>10 [20, 30]</li><li>30 [10, 20, 30]</li><li>Error: cannot pop from a list</li></ol>
+print(top, stack)</div><div class="q-opts-live" data-correct="0"><button type="button" class="quiz-opt" data-i="0"><span>a. 30 [10, 20]</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. 10 [20, 30]</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. 30 [10, 20, 30]</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. Error: cannot pop from a list</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>pop() with no argument removes and returns the LAST element (30, the most recently pushed, following LIFO), leaving the stack as [10, 20].</p><div class="answer">(a) 30 [10, 20]</div></div>
 </div><div class="question-card" id="q3" data-year="2023">
@@ -58,7 +58,7 @@ print(top, stack)</div><ol class="q-opts" type="a"><li>30 [10, 20]</li><li>10 [2
 <div class="solution-box"><h5>✅ Solution</h5><p>This is a correct and complete explanation: a stack following the LIFO principle, where the most recently pushed element is always removed first, directly explains why popping all elements yields them in reverse order of pushing.</p><div class="answer">(a) Both A and R are true and R is the correct explanation of A.</div></div>
 </div><div class="question-card" id="q4" data-year="2024">
 <div class="q-meta"><span class="q-num">Q4</span><span>MCQ</span><span class="marks">1 Mark</span><span class="q-tag" title="Written to match this year's CBSE board pattern">CBSE 2024 Pattern</span></div>
-<div class="q-text">Which of the following best describes the PEEK (or 'top') operation on a stack?</div><ol class="q-opts" type="a"><li>PEEK removes and returns the top element, just like POP</li><li>PEEK returns the value of the top element without removing it from the stack, typically implemented as stack[-1] for a list-based stack</li><li>PEEK adds a new element to the top of the stack</li><li>PEEK can only be used on an empty stack</li></ol>
+<div class="q-text">Which of the following best describes the PEEK (or 'top') operation on a stack?</div><div class="q-opts-live" data-correct="1"><button type="button" class="quiz-opt" data-i="0"><span>a. PEEK removes and returns the top element, just like POP</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. PEEK returns the value of the top element without removing it from the stack, typically implemented as stack[-1] for a list-based stack</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. PEEK adds a new element to the top of the stack</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. PEEK can only be used on an empty stack</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>PEEK returns the value of the top element without removing it from the stack, typically implemented as stack[-1] for a list-based stack.</p><div class="answer">(b) PEEK returns the value of the top element without removing it from the stack, typically implemented as stack[-1] for a list-based stack</div></div>
 </div><div class="question-card" id="q5" data-year="2024">
@@ -68,7 +68,7 @@ print(top, stack)</div><ol class="q-opts" type="a"><li>30 [10, 20]</li><li>10 [2
 <div class="solution-box"><h5>✅ Solution</h5><p>This is a correct and complete explanation: PEEK being designed only to return the top element's value for inspection, without any removal or insertion operation, directly explains why it does not modify the stack's contents.</p><div class="answer">(a) Both A and R are true and R is the correct explanation of A.</div></div>
 </div><div class="question-card" id="q6" data-year="2023">
 <div class="q-meta"><span class="q-num">Q6</span><span>MCQ</span><span class="marks">1 Mark</span><span class="q-tag" title="Written to match this year's CBSE board pattern">CBSE 2023 Pattern</span></div>
-<div class="q-text">What happens when pop() is attempted on an empty Python list without a prior check?</div><ol class="q-opts" type="a"><li>It silently returns None</li><li>It raises an IndexError: pop from empty list</li><li>It returns 0 by default</li><li>It automatically returns the stack to its previous state</li></ol>
+<div class="q-text">What happens when pop() is attempted on an empty Python list without a prior check?</div><div class="q-opts-live" data-correct="1"><button type="button" class="quiz-opt" data-i="0"><span>a. It silently returns None</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. It raises an IndexError: pop from empty list</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. It returns 0 by default</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. It automatically returns the stack to its previous state</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>Calling pop() on an empty list raises an IndexError: pop from empty list, which is why a stack's pop operation must always check for emptiness (underflow) before popping.</p><div class="answer">(b) It raises an IndexError: pop from empty list</div></div>
 </div><div class="question-card" id="q7" data-year="2024">
@@ -78,7 +78,7 @@ print(top, stack)</div><ol class="q-opts" type="a"><li>30 [10, 20]</li><li>10 [2
 <div class="solution-box"><h5>✅ Solution</h5><p>This is a correct and complete explanation: list.pop() requiring at least one element present to remove and return the last one directly explains why calling it on an empty list raises an IndexError.</p><div class="answer">(a) Both A and R are true and R is the correct explanation of A.</div></div>
 </div><div class="question-card" id="q8" data-year="2023">
 <div class="q-meta"><span class="q-num">Q8</span><span>MCQ</span><span class="marks">1 Mark</span><span class="q-tag" title="Written to match this year's CBSE board pattern">CBSE 2023 Pattern</span></div>
-<div class="q-text">Which of the following real-world scenarios is the LEAST appropriate application of a stack data structure?</div><ol class="q-opts" type="a"><li>Managing the 'undo' history of actions in a text editor</li><li>Checking whether parentheses in an expression are balanced</li><li>Maintaining a first-come-first-served queue of customers waiting for service</li><li>Keeping track of function calls during program execution (the call stack)</li></ol>
+<div class="q-text">Which of the following real-world scenarios is the LEAST appropriate application of a stack data structure?</div><div class="q-opts-live" data-correct="2"><button type="button" class="quiz-opt" data-i="0"><span>a. Managing the 'undo' history of actions in a text editor</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. Checking whether parentheses in an expression are balanced</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. Maintaining a first-come-first-served queue of customers waiting for service</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. Keeping track of function calls during program execution (the call stack)</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>A first-come-first-served queue follows FIFO (First In, First Out) order, which is the behavior of a QUEUE data structure, not a stack (LIFO); the other three scenarios are classic stack applications.</p><div class="answer">(c) Maintaining a first-come-first-served queue of customers waiting for service</div></div>
 </div><div class="question-card" id="q9" data-year="2024">
@@ -89,7 +89,7 @@ stack.append('a')
 stack.append('b')
 stack.append('c')
 print(stack[-1])
-print(len(stack))</div><ol class="q-opts" type="a"><li>c\n3</li><li>a\n3</li><li>c\n2</li><li>Error: stack[-1] is invalid syntax</li></ol>
+print(len(stack))</div><div class="q-opts-live" data-correct="0"><button type="button" class="quiz-opt" data-i="0"><span>a. c\n3</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. a\n3</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. c\n2</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. Error: stack[-1] is invalid syntax</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>stack[-1] accesses the last element ('c', the top of the stack) without removing it, so it prints 'c'; len(stack) prints 3 since no elements were removed.</p><div class="answer">(a) c\n3</div></div>
 </div><div class="question-card" id="q10" data-year="2023">
@@ -99,12 +99,12 @@ print(len(stack))</div><ol class="q-opts" type="a"><li>c\n3</li><li>a\n3</li><li
 <div class="solution-box"><h5>✅ Solution</h5><p>This is a correct and complete explanation: the most recent action being the first to be undone, matching LIFO behavior, directly explains why a stack suits undo functionality.</p><div class="answer">(a) Both A and R are true and R is the correct explanation of A.</div></div>
 </div><div class="question-card" id="q11" data-year="2024">
 <div class="q-meta"><span class="q-num">Q11</span><span>MCQ</span><span class="marks">1 Mark</span><span class="q-tag" title="Written to match this year's CBSE board pattern">CBSE 2024 Pattern</span></div>
-<div class="q-text">In the context of expression evaluation, what does 'infix notation' mean?</div><ol class="q-opts" type="a"><li>The operator is written before both operands, e.g. +AB</li><li>The operator is written between the two operands, e.g. A+B</li><li>The operator is written after both operands, e.g. AB+</li><li>The operands are written without any operator</li></ol>
+<div class="q-text">In the context of expression evaluation, what does 'infix notation' mean?</div><div class="q-opts-live" data-correct="1"><button type="button" class="quiz-opt" data-i="0"><span>a. The operator is written before both operands, e.g. +AB</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. The operator is written between the two operands, e.g. A+B</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. The operator is written after both operands, e.g. AB+</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. The operands are written without any operator</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>Infix notation places the operator between the two operands, e.g. A+B, which is the conventional way humans normally write arithmetic expressions.</p><div class="answer">(b) The operator is written between the two operands, e.g. A+B</div></div>
 </div><div class="question-card" id="q12" data-year="2023">
 <div class="q-meta"><span class="q-num">Q12</span><span>MCQ</span><span class="marks">1 Mark</span><span class="q-tag" title="Written to match this year's CBSE board pattern">CBSE 2023 Pattern</span></div>
-<div class="q-text">In the context of expression evaluation, what does 'postfix notation' (also called Reverse Polish Notation) mean?</div><ol class="q-opts" type="a"><li>The operator is written before both operands, e.g. +AB</li><li>The operator is written between the two operands, e.g. A+B</li><li>The operator is written after both operands, e.g. AB+</li><li>Postfix notation never requires any operators</li></ol>
+<div class="q-text">In the context of expression evaluation, what does 'postfix notation' (also called Reverse Polish Notation) mean?</div><div class="q-opts-live" data-correct="2"><button type="button" class="quiz-opt" data-i="0"><span>a. The operator is written before both operands, e.g. +AB</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. The operator is written between the two operands, e.g. A+B</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. The operator is written after both operands, e.g. AB+</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. Postfix notation never requires any operators</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>Postfix notation places the operator after both operands, e.g. AB+, which allows expressions to be evaluated using a stack without needing parentheses to indicate precedence.</p><div class="answer">(c) The operator is written after both operands, e.g. AB+</div></div>
 </div><div class="question-card" id="q13" data-year="2024">
@@ -121,12 +121,12 @@ def reverse_string(s):
     while stack:
         result += stack.pop()
     return result
-print(reverse_string('HELLO'))</div><ol class="q-opts" type="a"><li>OLLEH</li><li>HELLO</li><li>Error: strings cannot be converted to a list</li><li>Empty string</li></ol>
+print(reverse_string('HELLO'))</div><div class="q-opts-live" data-correct="0"><button type="button" class="quiz-opt" data-i="0"><span>a. OLLEH</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. HELLO</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. Error: strings cannot be converted to a list</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. Empty string</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>list(s) converts the string into a list of characters; popping repeatedly removes characters from the end first (LIFO), building the reversed string 'OLLEH'.</p><div class="answer">(a) OLLEH</div></div>
 </div><div class="question-card" id="q15" data-year="2024">
 <div class="q-meta"><span class="q-num">Q15</span><span>MCQ</span><span class="marks">1 Mark</span><span class="q-tag" title="Written to match this year's CBSE board pattern">CBSE 2024 Pattern</span></div>
-<div class="q-text">Which of the following expressions would correctly be identified as having UNBALANCED parentheses by a stack-based checking algorithm?</div><ol class="q-opts" type="a"><li>(a+b)*(c-d)</li><li>((a+b)*c)</li><li>(a+b))*(c</li><li>(a*(b+c))</li></ol>
+<div class="q-text">Which of the following expressions would correctly be identified as having UNBALANCED parentheses by a stack-based checking algorithm?</div><div class="q-opts-live" data-correct="2"><button type="button" class="quiz-opt" data-i="0"><span>a. (a+b)*(c-d)</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. ((a+b)*c)</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. (a+b))*(c</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. (a*(b+c))</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>In (a+b))*(c, there is an extra closing parenthesis with no matching open bracket (the second ')' finds an empty stack), making it unbalanced; the other three options have correctly matched and nested parentheses.</p><div class="answer">(c) (a+b))*(c</div></div>
 </div><div class="question-card" id="q16" data-year="2023">
@@ -136,7 +136,7 @@ print(reverse_string('HELLO'))</div><ol class="q-opts" type="a"><li>OLLEH</li><l
 <div class="solution-box"><h5>✅ Solution</h5><p>This is a correct and complete explanation: the dictionary allowing the algorithm to check that each closing bracket matches the specific type of opening bracket most recently pushed, directly explains why mixed bracket types can be validated correctly.</p><div class="answer">(a) Both A and R are true and R is the correct explanation of A.</div></div>
 </div><div class="question-card" id="q17" data-year="2024">
 <div class="q-meta"><span class="q-num">Q17</span><span>MCQ</span><span class="marks">1 Mark</span><span class="q-tag" title="Written to match this year's CBSE board pattern">CBSE 2024 Pattern</span></div>
-<div class="q-text">When a Python function calls another function, which internally maintained data structure keeps track of the sequence of active (not-yet-returned) function calls?</div><ol class="q-opts" type="a"><li>A queue</li><li>The call stack</li><li>A linked list</li><li>A hash table</li></ol>
+<div class="q-text">When a Python function calls another function, which internally maintained data structure keeps track of the sequence of active (not-yet-returned) function calls?</div><div class="q-opts-live" data-correct="1"><button type="button" class="quiz-opt" data-i="0"><span>a. A queue</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. The call stack</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. A linked list</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. A hash table</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>The call stack is the internal data structure that keeps track of active function calls, following LIFO order: the most recently called function must return before control returns to its caller.</p><div class="answer">(b) The call stack</div></div>
 </div><div class="question-card" id="q18" data-year="2024">
@@ -148,12 +148,12 @@ stack.append(1)
 stack.append(2)
 stack.append(3)
 print(stack.pop())
-print(list(stack))</div><ol class="q-opts" type="a"><li>3\n[1, 2]</li><li>1\n[2, 3]</li><li>3\n[1, 2, 3]</li><li>Error: deque has no pop method</li></ol>
+print(list(stack))</div><div class="q-opts-live" data-correct="0"><button type="button" class="quiz-opt" data-i="0"><span>a. 3\n[1, 2]</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. 1\n[2, 3]</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. 3\n[1, 2, 3]</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. Error: deque has no pop method</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>collections.deque also supports append() and pop() from the right end just like a list, so it behaves identically as a stack here: pop() removes 3 (the last-pushed), leaving [1, 2].</p><div class="answer">(a) 3\n[1, 2]</div></div>
 </div><div class="question-card" id="q19" data-year="2023">
 <div class="q-meta"><span class="q-num">Q19</span><span>MCQ</span><span class="marks">1 Mark</span><span class="q-tag" title="Written to match this year's CBSE board pattern">CBSE 2023 Pattern</span></div>
-<div class="q-text">Which Python module provides the deque class commonly used for efficient stack and queue implementations?</div><ol class="q-opts" type="a"><li>itertools</li><li>collections</li><li>functools</li><li>heapq</li></ol>
+<div class="q-text">Which Python module provides the deque class commonly used for efficient stack and queue implementations?</div><div class="q-opts-live" data-correct="1"><button type="button" class="quiz-opt" data-i="0"><span>a. itertools</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. collections</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. functools</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. heapq</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>The collections module provides the deque (double-ended queue) class, which supports efficient appends and pops from both ends.</p><div class="answer">(b) collections</div></div>
 </div><div class="question-card" id="q20" data-year="2023">
@@ -168,17 +168,17 @@ stack_of_lists = []
 stack_of_lists.append([1, 2])
 stack_of_lists.append([3, 4, 5])
 top = stack_of_lists.pop()
-print(top, len(stack_of_lists))</div><ol class="q-opts" type="a"><li>[3, 4, 5] 1</li><li>[1, 2] 1</li><li>[3, 4, 5] 2</li><li>Error: cannot push a list onto a stack</li></ol>
+print(top, len(stack_of_lists))</div><div class="q-opts-live" data-correct="0"><button type="button" class="quiz-opt" data-i="0"><span>a. [3, 4, 5] 1</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. [1, 2] 1</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. [3, 4, 5] 2</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. Error: cannot push a list onto a stack</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>A stack can hold any type of element, including lists; pop() removes and returns the last-pushed element [3, 4, 5], leaving the stack with 1 remaining element.</p><div class="answer">(a) [3, 4, 5] 1</div></div>
 </div><div class="question-card" id="q22" data-year="2023">
 <div class="q-meta"><span class="q-num">Q22</span><span>MCQ</span><span class="marks">1 Mark</span><span class="q-tag" title="Written to match this year's CBSE board pattern">CBSE 2023 Pattern</span></div>
-<div class="q-text">A web browser maintains a 'back' button history using a stack-like structure. If the user visits pages P1, P2, P3 in order and then clicks 'back' once, which page is shown?</div><ol class="q-opts" type="a"><li>P1</li><li>P2</li><li>P3</li><li>A new blank page</li></ol>
+<div class="q-text">A web browser maintains a 'back' button history using a stack-like structure. If the user visits pages P1, P2, P3 in order and then clicks 'back' once, which page is shown?</div><div class="q-opts-live" data-correct="1"><button type="button" class="quiz-opt" data-i="0"><span>a. P1</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. P2</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. P3</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. A new blank page</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>The pages are effectively pushed in order P1, P2, P3, with P3 on top (current page); clicking 'back' once pops P3 and displays the next one down, P2.</p><div class="answer">(b) P2</div></div>
 </div><div class="question-card" id="q23" data-year="2024">
 <div class="q-meta"><span class="q-num">Q23</span><span>MCQ</span><span class="marks">1 Mark</span><span class="q-tag" title="Written to match this year's CBSE board pattern">CBSE 2024 Pattern</span></div>
-<div class="q-text">What is the time complexity of the push and pop operations on a stack implemented using a Python list (via append() and pop() with no index argument)?</div><ol class="q-opts" type="a"><li>O(n) for both operations</li><li>O(1) (amortized constant time) for both operations</li><li>O(log n) for push and O(1) for pop</li><li>O(n^2) for both operations</li></ol>
+<div class="q-text">What is the time complexity of the push and pop operations on a stack implemented using a Python list (via append() and pop() with no index argument)?</div><div class="q-opts-live" data-correct="1"><button type="button" class="quiz-opt" data-i="0"><span>a. O(n) for both operations</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. O(1) (amortized constant time) for both operations</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. O(log n) for push and O(1) for pop</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. O(n^2) for both operations</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>append() and pop() (from the end, with no index) on a Python list are O(1) amortized constant-time operations, since no shifting of other elements is required.</p><div class="answer">(b) O(1) (amortized constant time) for both operations</div></div>
 </div><div class="question-card" id="q24" data-year="2023">
@@ -188,7 +188,7 @@ print(top, len(stack_of_lists))</div><ol class="q-opts" type="a"><li>[3, 4, 5] 1
 <div class="solution-box"><h5>✅ Solution</h5><p>This is a correct and complete explanation: ensuring higher- or equal-precedence operators from earlier are output first correctly reflects left-to-right evaluation order for same-precedence operators, directly explaining the stack's popping rule.</p><div class="answer">(a) Both A and R are true and R is the correct explanation of A.</div></div>
 </div><div class="question-card" id="q25" data-year="2024">
 <div class="q-meta"><span class="q-num">Q25</span><span>MCQ</span><span class="marks">1 Mark</span><span class="q-tag" title="Written to match this year's CBSE board pattern">CBSE 2024 Pattern</span></div>
-<div class="q-text">Which of the following is NOT a standard operation typically associated with a stack abstract data type?</div><ol class="q-opts" type="a"><li>push</li><li>pop</li><li>peek</li><li>enqueue</li></ol>
+<div class="q-text">Which of the following is NOT a standard operation typically associated with a stack abstract data type?</div><div class="q-opts-live" data-correct="3"><button type="button" class="quiz-opt" data-i="0"><span>a. push</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. pop</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. peek</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. enqueue</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>enqueue is an operation associated with a queue (adding to the rear), not a stack; push, pop, and peek are the standard stack operations.</p><div class="answer">(d) enqueue</div></div>
 </div><div class="question-card" id="q26" data-year="2023">
@@ -205,7 +205,7 @@ def decimal_to_binary(n):
     while stack:
         binary += str(stack.pop())
     return binary
-print(decimal_to_binary(13))</div><ol class="q-opts" type="a"><li>1101</li><li>1011</li><li>13</li><li>0000</li></ol>
+print(decimal_to_binary(13))</div><div class="q-opts-live" data-correct="0"><button type="button" class="quiz-opt" data-i="0"><span>a. 1101</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. 1011</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. 13</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. 0000</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>13 in binary: 13%2=1,13//2=6; 6%2=0,6//2=3; 3%2=1,3//2=1; 1%2=1,1//2=0; stack=[1,0,1,1]; popping gives '1','1','0','1' -> '1101'.</p><div class="answer">(a) 1101</div></div>
 </div><div class="question-card" id="q27" data-year="2024">
@@ -215,7 +215,7 @@ print(decimal_to_binary(13))</div><ol class="q-opts" type="a"><li>1101</li><li>1
 <div class="solution-box"><h5>✅ Solution</h5><p>This is a correct and complete explanation: popping all characters off a stack filled in original order produces the reversed string, which can be compared to the original, directly explaining why a stack can check for palindromes.</p><div class="answer">(a) Both A and R are true and R is the correct explanation of A.</div></div>
 </div><div class="question-card" id="q28" data-year="2023">
 <div class="q-meta"><span class="q-num">Q28</span><span>MCQ</span><span class="marks">1 Mark</span><span class="q-tag" title="Written to match this year's CBSE board pattern">CBSE 2023 Pattern</span></div>
-<div class="q-text">Which of the following best describes the space complexity of a stack-based implementation that processes n elements, storing all of them on the stack at once?</div><ol class="q-opts" type="a"><li>O(1), constant space regardless of n</li><li>O(n), space grows linearly with the number of elements stored</li><li>O(log n), space grows logarithmically</li><li>O(n^2), space grows quadratically</li></ol>
+<div class="q-text">Which of the following best describes the space complexity of a stack-based implementation that processes n elements, storing all of them on the stack at once?</div><div class="q-opts-live" data-correct="1"><button type="button" class="quiz-opt" data-i="0"><span>a. O(1), constant space regardless of n</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. O(n), space grows linearly with the number of elements stored</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. O(log n), space grows logarithmically</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. O(n^2), space grows quadratically</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>Since the stack must hold a reference to each of the n elements simultaneously (in the worst case, all pushed before any popped), its space complexity is O(n), linear in the number of elements.</p><div class="answer">(b) O(n), space grows linearly with the number of elements stored</div></div>
 </div><div class="question-card" id="q29" data-year="2024">
@@ -230,12 +230,12 @@ stack = []
 stack.append({'name': 'Rahul', 'marks': 85})
 stack.append({'name': 'Priya', 'marks': 92})
 top_student = stack.pop()
-print(top_student['name'])</div><ol class="q-opts" type="a"><li>Priya</li><li>Rahul</li><li>Error: cannot push a dictionary onto a stack</li><li>None</li></ol>
+print(top_student['name'])</div><div class="q-opts-live" data-correct="0"><button type="button" class="quiz-opt" data-i="0"><span>a. Priya</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. Rahul</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. Error: cannot push a dictionary onto a stack</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. None</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>A stack (Python list) can hold dictionaries as elements; pop() removes and returns the last-pushed dictionary ({'name': 'Priya', ...}), so top_student['name'] is 'Priya'.</p><div class="answer">(a) Priya</div></div>
 </div><div class="question-card" id="q31" data-year="2023">
 <div class="q-meta"><span class="q-num">Q31</span><span>MCQ</span><span class="marks">1 Mark</span><span class="q-tag" title="Written to match this year's CBSE board pattern">CBSE 2023 Pattern</span></div>
-<div class="q-text">Which of the following is the correct sequence of operations to check if a sequence of pushes and pops on a stack is valid, given push order [1,2,3,4,5] and a claimed pop order [4,5,3,2,1]?</div><ol class="q-opts" type="a"><li>Push 1,2,3,4; pop 4; pop 5 is invalid since 5 hasn't been pushed yet, so this order is actually impossible without pushing 5 first</li><li>Push 1,2,3,4; pop 4; push 5; pop 5; pop 3; pop 2; pop 1 — this is a valid sequence</li><li>This pop order is never achievable from this push order under any interleaving</li><li>Pop orders must always exactly reverse the push order</li></ol>
+<div class="q-text">Which of the following is the correct sequence of operations to check if a sequence of pushes and pops on a stack is valid, given push order [1,2,3,4,5] and a claimed pop order [4,5,3,2,1]?</div><div class="q-opts-live" data-correct="1"><button type="button" class="quiz-opt" data-i="0"><span>a. Push 1,2,3,4; pop 4; pop 5 is invalid since 5 hasn't been pushed yet, so this order is actually impossible without pushing 5 first</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. Push 1,2,3,4; pop 4; push 5; pop 5; pop 3; pop 2; pop 1 — this is a valid sequence</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. This pop order is never achievable from this push order under any interleaving</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. Pop orders must always exactly reverse the push order</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>By interleaving pushes and pops (push 1,2,3,4; pop gives 4; push 5; pop gives 5; pop gives 3; pop gives 2; pop gives 1), the claimed pop order [4,5,3,2,1] is achievable, demonstrating that pops need not wait for all pushes to finish.</p><div class="answer">(b) Push 1,2,3,4; pop 4; push 5; pop 5; pop 3; pop 2; pop 1 — this is a valid sequence</div></div>
 </div><div class="question-card" id="q32" data-year="2024">
@@ -250,7 +250,7 @@ stack = [1, 2, 3]
 stack2 = stack.copy()
 stack2.pop()
 print(stack)
-print(stack2)</div><ol class="q-opts" type="a"><li>[1, 2, 3]\n[1, 2]</li><li>[1, 2]\n[1, 2]</li><li>[1, 2, 3]\n[1, 2, 3]</li><li>Error: cannot copy a stack</li></ol>
+print(stack2)</div><div class="q-opts-live" data-correct="0"><button type="button" class="quiz-opt" data-i="0"><span>a. [1, 2, 3]\n[1, 2]</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. [1, 2]\n[1, 2]</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. [1, 2, 3]\n[1, 2, 3]</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. Error: cannot copy a stack</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>copy() creates a shallow copy; popping from stack2 does not affect the original stack list, so stack remains [1, 2, 3] while stack2 becomes [1, 2].</p><div class="answer">(a) [1, 2, 3]\n[1, 2]</div></div>
 </div><div class="question-card" id="q34" data-year="2024">
@@ -270,7 +270,7 @@ def evaluate_postfix(expr):
             elif t == '*': stack.append(a * b)
             elif t == '/': stack.append(a // b)
     return stack.pop()
-print(evaluate_postfix('6 2 3 + -'))</div><ol class="q-opts" type="a"><li>1</li><li>11</li><li>-1</li><li>6</li></ol>
+print(evaluate_postfix('6 2 3 + -'))</div><div class="q-opts-live" data-correct="0"><button type="button" class="quiz-opt" data-i="0"><span>a. 1</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. 11</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. -1</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. 6</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>Tokens: 6,2,3,+,-; push 6,2,3; '+': pop 3,2, compute 2+3=5, push 5; stack=[6,5]; '-': pop 5,6, compute 6-5=1, push 1; result 1.</p><div class="answer">(a) 1</div></div>
 </div><div class="question-card" id="q35" data-year="2023">
@@ -280,7 +280,7 @@ print(evaluate_postfix('6 2 3 + -'))</div><ol class="q-opts" type="a"><li>1</li>
 <div class="solution-box"><h5>✅ Solution</h5><p>This is a correct and complete explanation: both problems requiring that each closing marker matches the most recently opened, still-unclosed marker, which is what a stack's LIFO order tracks, directly explains why the same algorithm applies to both.</p><div class="answer">(a) Both A and R are true and R is the correct explanation of A.</div></div>
 </div><div class="question-card" id="q36" data-year="2023">
 <div class="q-meta"><span class="q-num">Q36</span><span>MCQ</span><span class="marks">1 Mark</span><span class="q-tag" title="Written to match this year's CBSE board pattern">CBSE 2023 Pattern</span></div>
-<div class="q-text">Which statement about the relationship between a stack and recursion is correct?</div><ol class="q-opts" type="a"><li>Stacks and recursion are entirely unrelated concepts</li><li>Every recursive function call is managed using an implicit call stack maintained by the programming language's runtime, following LIFO order</li><li>Recursion never uses a stack; only iterative solutions use stacks</li><li>A stack can only be used with recursive functions, never with iterative ones</li></ol>
+<div class="q-text">Which statement about the relationship between a stack and recursion is correct?</div><div class="q-opts-live" data-correct="1"><button type="button" class="quiz-opt" data-i="0"><span>a. Stacks and recursion are entirely unrelated concepts</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. Every recursive function call is managed using an implicit call stack maintained by the programming language's runtime, following LIFO order</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. Recursion never uses a stack; only iterative solutions use stacks</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. A stack can only be used with recursive functions, never with iterative ones</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>Every recursive function call is managed using an implicit call stack maintained by the language runtime, following LIFO order: the most recently called (innermost) function returns first.</p><div class="answer">(b) Every recursive function call is managed using an implicit call stack maintained by the programming language's runtime, following LIFO order</div></div>
 </div><div class="question-card" id="q37" data-year="2024">
@@ -291,7 +291,7 @@ for i in range(1, 6):
     if i % 2 == 0:
         stack.append(i)
 print(stack)
-print(stack.pop() if stack else 'empty')</div><ol class="q-opts" type="a"><li>[2, 4]\n4</li><li>[2, 4]\n2</li><li>[1, 2, 3, 4, 5]\n5</li><li>empty\nempty</li></ol>
+print(stack.pop() if stack else 'empty')</div><div class="q-opts-live" data-correct="0"><button type="button" class="quiz-opt" data-i="0"><span>a. [2, 4]\n4</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. [2, 4]\n2</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. [1, 2, 3, 4, 5]\n5</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. empty\nempty</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>Only even numbers from range(1,6) (i.e. 2 and 4) are pushed, giving stack=[2,4]; pop() removes and returns the last-pushed element, 4.</p><div class="answer">(a) [2, 4]\n4</div></div>
 </div><div class="question-card" id="q38" data-year="2023">
@@ -301,7 +301,7 @@ print(stack.pop() if stack else 'empty')</div><ol class="q-opts" type="a"><li>[2
 <div class="solution-box"><h5>✅ Solution</h5><p>This is a correct and complete explanation: .copy() creating a new, independent list object means operations on the copy do not affect the original, directly explaining why the original stack is preserved.</p><div class="answer">(a) Both A and R are true and R is the correct explanation of A.</div></div>
 </div><div class="question-card" id="q39" data-year="2024">
 <div class="q-meta"><span class="q-num">Q39</span><span>MCQ</span><span class="marks">1 Mark</span><span class="q-tag" title="Written to match this year's CBSE board pattern">CBSE 2024 Pattern</span></div>
-<div class="q-text">A matchmaking game pairs the most recently joined player with the next available opponent (last joined, first matched). Which data structure models this behavior?</div><ol class="q-opts" type="a"><li>A queue, since fairness by arrival order matters most</li><li>A stack, since LIFO order matches 'last joined, first matched' behavior</li><li>A dictionary, since player names must be unique</li><li>A set, since duplicate matches must be avoided</li></ol>
+<div class="q-text">A matchmaking game pairs the most recently joined player with the next available opponent (last joined, first matched). Which data structure models this behavior?</div><div class="q-opts-live" data-correct="1"><button type="button" class="quiz-opt" data-i="0"><span>a. A queue, since fairness by arrival order matters most</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. A stack, since LIFO order matches 'last joined, first matched' behavior</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. A dictionary, since player names must be unique</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. A set, since duplicate matches must be avoided</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>'Last joined, first matched' is exactly LIFO behavior, which a stack models directly; the most recently added (joined) player is the first to be removed (matched).</p><div class="answer">(b) A stack, since LIFO order matches 'last joined, first matched' behavior</div></div>
 </div><div class="question-card" id="q40" data-year="2023">
@@ -310,7 +310,7 @@ print(stack.pop() if stack else 'empty')</div><ol class="q-opts" type="a"><li>[2
 stack = [10, 20, 30]
 while len(stack) > 1:
     stack.pop()
-print(stack)</div><ol class="q-opts" type="a"><li>[10]</li><li>[]</li><li>[10, 20]</li><li>[30]</li></ol>
+print(stack)</div><div class="q-opts-live" data-correct="0"><button type="button" class="quiz-opt" data-i="0"><span>a. [10]</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. []</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. [10, 20]</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. [30]</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>The loop keeps popping the last element as long as more than 1 element remains; starting from [10,20,30], it pops 30 then 20, stopping when only [10] remains (len==1).</p><div class="answer">(a) [10]</div></div>
 </div><div class="question-card" id="q41" data-year="2024">
@@ -325,12 +325,12 @@ stack = []
 stack.extend([1, 2, 3])
 stack.append(4)
 print(stack)
-print(stack.pop())</div><ol class="q-opts" type="a"><li>[1, 2, 3, 4]\n4</li><li>[1, 2, 3]\n3</li><li>[1, 2, 3, 4]\n1</li><li>Error: extend() cannot be used on a stack</li></ol>
+print(stack.pop())</div><div class="q-opts-live" data-correct="0"><button type="button" class="quiz-opt" data-i="0"><span>a. [1, 2, 3, 4]\n4</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. [1, 2, 3]\n3</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. [1, 2, 3, 4]\n1</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. Error: extend() cannot be used on a stack</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>extend([1,2,3]) adds each element individually, giving [1,2,3]; append(4) adds 4, giving [1,2,3,4]; pop() removes and returns the last element, 4.</p><div class="answer">(a) [1, 2, 3, 4]\n4</div></div>
 </div><h3 class="q-section-head">✍️ More Practice Questions</h3><div class="question-card" id="q43">
 <div class="q-meta"><span class="q-num">Q43</span><span>MCQ</span><span class="marks">1 Mark</span></div>
-<div class="q-text">Which principle does a stack data structure follow?</div><ol class="q-opts" type="a"><li>FIFO (First In, First Out)</li><li>LIFO (Last In, First Out)</li><li>Random access</li><li>Priority-based access</li></ol>
+<div class="q-text">Which principle does a stack data structure follow?</div><div class="q-opts-live" data-correct="1"><button type="button" class="quiz-opt" data-i="0"><span>a. FIFO (First In, First Out)</span></button><button type="button" class="quiz-opt" data-i="1"><span>b. LIFO (Last In, First Out)</span></button><button type="button" class="quiz-opt" data-i="2"><span>c. Random access</span></button><button type="button" class="quiz-opt" data-i="3"><span>d. Priority-based access</span></button></div>
 <button class="solution-toggle" onclick="toggleSolution(this)">✅ Show Solution</button>
 <div class="solution-box"><h5>✅ Solution</h5><p>A stack follows the LIFO (Last In, First Out) principle — the most recently added ('pushed') element is always the very first one to be removed ('popped'), similar to a physical stack of plates where only the topmost plate can be added or removed at any time.</p><div class="answer">(b) LIFO (Last In, First Out)</div></div>
 </div><div class="question-card" id="q44">
@@ -717,6 +717,6 @@ Predict the output and explain how the 'seen' set prevents duplicates while pres
 </div>
 <div class="footer-bottom"><p>© 2026 ExamSolves.in · Practice questions follow the CBSE board pattern. Not affiliated with CBSE or NCERT.</p></div>
 </div></footer>
-<script src="../../script.js?v=20261217104206"></script>
+<script src="../../script.js?v=20261217125042"></script>
 </body>
 </html>

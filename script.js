@@ -43,6 +43,24 @@ document.addEventListener('click', function (e) {
   });
 });
 
+// Click-to-grade MCQ options in the normal question list (every chapter/sample-paper/past-year
+// page), not just inside the separate "Chapter Quiz" mode. One delegated listener registered
+// once on page load -- works for every question on the page without needing per-button setup.
+document.addEventListener('click', function (e) {
+  var btn = e.target.closest('.q-opts-live .quiz-opt');
+  if (!btn || btn.disabled) return;
+  var box = btn.closest('.q-opts-live');
+  if (box.classList.contains('graded')) return;
+  box.classList.add('graded');
+  var correct = parseInt(box.dataset.correct, 10);
+  var chosen = parseInt(btn.dataset.i, 10);
+  box.querySelectorAll('.quiz-opt').forEach(function (b, i) {
+    b.disabled = true;
+    if (i === correct) b.classList.add('opt-correct');
+    else if (i === chosen) b.classList.add('opt-wrong');
+  });
+});
+
 // Chapter search
 (function () {
   var root = document.body.getAttribute('data-root') || '';
