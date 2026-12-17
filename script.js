@@ -103,43 +103,47 @@ function startChapterQuiz(btn) {
   var player = box.querySelector('.quiz-player');
   btn.style.display = 'none';
   player.style.display = 'block';
-  var idx = 0, correct = 0;
+  var idx = 0, correct = 0, marksScored = 0, results = [];
 
   function render() {
     var q = qs[idx];
     var html = '<div class="quiz-progress">Question ' + (idx + 1) + ' of ' + qs.length + '</div>';
     html += '<div class="quiz-q-text">' + q.q + '</div>';
     if (q.o) {
+      // Click an option to grade instantly — no separate "Check Answer" step.
       html += '<div class="quiz-opts">' + q.o.map(function (opt, i) {
-        return '<label class="quiz-opt"><input type="radio" name="qzopt"' + ' value="' + i + '"> <span>' + opt + '</span></label>';
-      }).join('') + '</div><button type="button" class="btn btn-primary quiz-check-btn">Check Answer</button>';
+        return '<button type="button" class="quiz-opt" data-i="' + i + '"><span>' + opt + '</span></button>';
+      }).join('') + '</div>';
     } else {
       html += '<button type="button" class="btn btn-primary quiz-reveal-btn">Reveal Answer</button>';
     }
     html += '<div class="quiz-feedback"></div><div class="quiz-nav"></div>';
     player.innerHTML = html;
-    if (q.o) player.querySelector('.quiz-check-btn').addEventListener('click', function () { checkMCQ(q); });
-    else player.querySelector('.quiz-reveal-btn').addEventListener('click', function () { revealAns(q); });
+    if (q.o) {
+      player.querySelectorAll('.quiz-opt').forEach(function (b) {
+        b.addEventListener('click', function () { pickMCQ(q, parseInt(b.dataset.i, 10)); });
+      });
+    } else {
+      player.querySelector('.quiz-reveal-btn').addEventListener('click', function () { revealAns(q); });
+    }
   }
 
-  function checkMCQ(q) {
-    var checked = player.querySelector('input[name=qzopt]:checked');
+  function pickMCQ(q, chosen) {
     var fb = player.querySelector('.quiz-feedback');
-    if (!checked) { fb.textContent = 'Please select an option first.'; return; }
-    var chosen = parseInt(checked.value, 10);
     var opts = player.querySelectorAll('.quiz-opt');
+    var isCorrect = chosen === q.correct;
     opts.forEach(function (o, i) {
+      o.disabled = true;
       if (i === q.correct) o.classList.add('opt-correct');
       else if (i === chosen) o.classList.add('opt-wrong');
     });
-    if (chosen === q.correct) {
-      correct++;
+    if (isCorrect) {
+      correct++; marksScored += (q.m || 1);
       fb.innerHTML = '<span class="feedback-correct">✅ Correct!</span>';
     } else {
       fb.innerHTML = '<span class="feedback-wrong">❌ Not quite — the correct answer is highlighted.</span>';
     }
-    player.querySelectorAll('input[name=qzopt]').forEach(function (r) { r.disabled = true; });
-    player.querySelector('.quiz-check-btn').style.display = 'none';
+    results.push({ correct: isCorrect, m: q.m || 1, ch: q.ch });
     showNav();
   }
 
@@ -150,11 +154,13 @@ function startChapterQuiz(btn) {
       '<button type="button" class="btn-ghost quiz-missed">❌ I need to review this</button></div>';
     player.querySelector('.quiz-reveal-btn').style.display = 'none';
     fb.querySelector('.quiz-got-it').addEventListener('click', function () {
-      correct++;
+      correct++; marksScored += (q.m || 1);
+      results.push({ correct: true, m: q.m || 1, ch: q.ch });
       fb.querySelector('.quiz-selfmark').innerHTML = 'Marked: got it ✅';
       showNav();
     });
     fb.querySelector('.quiz-missed').addEventListener('click', function () {
+      results.push({ correct: false, m: q.m || 1, ch: q.ch });
       fb.querySelector('.quiz-selfmark').innerHTML = 'Marked: review again ❌';
       showNav();
     });
@@ -170,11 +176,32 @@ function startChapterQuiz(btn) {
   }
 
   function finish() {
+    var totalMarks = qs.reduce(function (s, q) { return s + (q.m || 1); }, 0);
     var pct = Math.round(100 * correct / qs.length);
-    player.innerHTML = '<div class="quiz-score"><h3>Your score: ' + correct + ' / ' + qs.length + ' (' + pct + '%)</h3>' +
-      '<button type="button" class="btn btn-primary quiz-restart-btn">Retry Quiz</button></div>';
+    var html = '<div class="quiz-score"><h3>Your score: ' + correct + ' / ' + qs.length + ' (' + pct + '%)</h3>' +
+      '<p class="quiz-marks">' + marksScored + ' / ' + totalMarks + ' marks</p>';
+    var hasCh = results.some(function (r) { return r.ch; });
+    if (hasCh) {
+      var byCh = {}, order = [];
+      results.forEach(function (r) {
+        if (!r.ch) return;
+        if (!byCh[r.ch]) { byCh[r.ch] = { c: 0, t: 0 }; order.push(r.ch); }
+        byCh[r.ch].t++;
+        if (r.correct) byCh[r.ch].c++;
+      });
+      html += '<div class="quiz-breakdown"><h4>By chapter</h4>' + order.map(function (ch) {
+        var d = byCh[ch];
+        var p = Math.round(100 * d.c / d.t);
+        var cls = p >= 70 ? 'qb-good' : (p >= 40 ? 'qb-mid' : 'qb-weak');
+        return '<div class="qb-row"><span class="qb-ch">' + ch + '</span>' +
+          '<div class="qb-bar"><div class="qb-fill ' + cls + '" style="width:' + p + '%"></div></div>' +
+          '<span class="qb-n">' + d.c + '/' + d.t + '</span></div>';
+      }).join('') + '</div>';
+    }
+    html += '<button type="button" class="btn btn-primary quiz-restart-btn">Retry Quiz</button></div>';
+    player.innerHTML = html;
     player.querySelector('.quiz-restart-btn').addEventListener('click', function () {
-      idx = 0; correct = 0; render();
+      idx = 0; correct = 0; marksScored = 0; results = []; render();
     });
   }
 
