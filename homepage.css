@@ -1,0 +1,121 @@
+/* ExamSolves — homepage-only hero redesign (Direction B: warm & student-centered)
+   Scoped additively: loaded only by index.html, after style.css. Does not touch
+   any class used on other pages (class10.html, class12.html, chapter pages, etc).
+   See CLAUDE.md "Design system" / "SEO preservation rules" before editing further. */
+
+:root {
+  --hb-ink: #2a241f;
+  --hb-cream: #fff8f0;
+  --hb-line: #f0e2d3;
+  --hb-text-light: #8a7a68;
+  --hb-coral: #e2673f;
+  --hb-coral-dark: #c24f2b;
+  --hb-teal: #1f6e63;
+  --hb-gold: #e0a62b;
+}
+
+/* ---------- Hero ---------- */
+.hb-hero {
+  position: relative;
+  overflow: hidden;
+  background: #fffaf4;
+  padding: 60px 0 52px;
+  text-align: left;
+}
+.hb-hero::after {
+  content: "";
+  position: absolute;
+  bottom: -120px;
+  right: -80px;
+  width: 360px;
+  height: 360px;
+  border-radius: 50%;
+  background: #ffe4cc;
+  opacity: .55;
+  pointer-events: none;
+}
+.hb-hero .container { position: relative; z-index: 1; }
+.hb-hero-inner { display: flex; align-items: center; gap: 56px; }
+.hb-hero-copy { flex: 1 1 500px; min-width: 0; }
+
+.hb-pill {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 7px 16px; border-radius: 999px; font-size: 13px; font-weight: 700;
+}
+.hb-pill-soft { background: #fff3e9; color: var(--hb-coral-dark); }
+
+.hb-title {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 4.2vw, 45px);
+  font-weight: 800; line-height: 1.15; color: var(--hb-ink);
+  margin: 20px 0 16px;
+}
+.hb-accent { color: var(--hb-coral); }
+
+.hb-sub {
+  color: var(--hb-text-light); font-size: 16px; line-height: 1.65;
+  max-width: 480px; margin-bottom: 26px;
+}
+
+.hb-hero .hero-search { max-width: 480px; margin-bottom: 18px; }
+.hb-hero .search-input.big {
+  border: 1.5px solid var(--hb-line);
+  border-radius: 999px;
+  box-shadow: 0 8px 20px -10px rgba(226,103,63,.35);
+}
+.hb-hero .search-input.big:focus { border-color: var(--hb-coral); box-shadow: 0 0 0 3px rgba(226,103,63,.18); }
+
+.hb-chips { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; margin-bottom: 28px; }
+.hb-chip-label { font-size: 12.5px; color: var(--hb-text-light); font-weight: 700; }
+.hb-chip {
+  display: inline-flex; align-items: center; padding: 8px 15px; border-radius: 999px;
+  font-size: 13px; font-weight: 600; background: #fff3e9; color: #7c4a2e;
+  border: 1px solid #fbd8bc; text-decoration: none; transition: background .15s;
+}
+.hb-chip:hover { background: #ffe6d2; }
+
+.hb-cta-row { display: flex; gap: 14px; flex-wrap: wrap; }
+.hb-btn {
+  display: inline-flex; align-items: center; gap: 8px; padding: 14px 26px;
+  border-radius: 999px; font-weight: 700; font-size: 15px; white-space: nowrap;
+  text-decoration: none; transition: all .15s;
+}
+.hb-btn-primary { background: var(--hb-coral); color: #fff; }
+.hb-btn-primary:hover { background: var(--hb-coral-dark); transform: translateY(-1px); }
+.hb-btn-outline { background: #fff; color: var(--hb-ink); border: 1.5px solid #ead9c6; }
+.hb-btn-outline:hover { border-color: var(--hb-coral); color: var(--hb-coral-dark); }
+
+.hb-hero-art { flex: 1 1 380px; max-width: 420px; position: relative; }
+.hb-hero-art img {
+  display: block; width: 100%; height: auto; border-radius: 28px;
+  box-shadow: 0 20px 44px -18px rgba(42,36,31,.35);
+}
+
+/* ---------- Quick-access strip ---------- */
+.hb-quick { padding: 8px 0 48px; background: #fff; }
+.hb-quick-grid { display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); gap: 18px; }
+.hb-qa-card {
+  display: block; border-radius: 20px; padding: 20px; min-height: 108px;
+  text-decoration: none; color: inherit; transition: transform .15s, box-shadow .15s;
+}
+.hb-qa-card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px -14px rgba(42,36,31,.25); }
+.hb-qa-title { font-size: 15px; font-weight: 700; color: var(--hb-ink); margin-bottom: 6px; }
+.hb-qa-sub { font-size: 12.5px; color: var(--hb-text-light); line-height: 1.45; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .hb-hero-inner { flex-direction: column; text-align: left; }
+  .hb-hero-art { flex: 0 0 auto; max-width: 100%; order: -1; margin-bottom: 8px; }
+  .hb-hero-copy { flex: 0 0 auto; }
+  .hb-quick-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (max-width: 640px) {
+  .hb-hero { padding: 28px 0 32px; }
+  .hb-title { font-size: 25px; margin: 14px 0 10px; }
+  .hb-sub { font-size: 13.5px; margin-bottom: 18px; }
+  .hb-hero .hero-search { margin-bottom: 14px; }
+  .hb-chips { margin-bottom: 18px; }
+  .hb-cta-row { gap: 10px; }
+  .hb-btn { flex: 1 1 auto; justify-content: center; padding: 13px 18px; font-size: 14px; }
+  .hb-hero-art img { border-radius: 20px; }
+}
