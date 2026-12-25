@@ -1,0 +1,42 @@
+# ExamSolves
+
+> Free CBSE Class 10 & 12 study resource: chapter-wise key points, thousands of
+> board-pattern solved questions (with full worked solutions), solved official
+> sample papers, past year papers, and formula sheets. Entirely free, no login
+> required. Content is written in ExamSolves' own words to match the style and
+> difficulty of real CBSE board questions — it is not copied verbatim from any
+> official paper.
+
+All chapter and sample-paper pages include a `FAQPage` structured-data block
+(JSON-LD, in each page's `<head>`) with every question on the page paired with
+its full worked-solution answer — this is the most reliable way to retrieve
+exact Q&A content for a given chapter.
+
+## Class 10
+
+- [All subjects](https://examsolves.in/class10.html): Maths, Science, Social
+  Science, English, Hindi — chapter-wise notes and solved questions.
+- [Sample papers](https://examsolves.in/class10.html): official CBSE sample
+  papers, solved.
+- [Past year papers](https://examsolves.in/past-year-papers.html): real board
+  papers, fully solved.
+
+## Class 12
+
+- [All subjects](https://examsolves.in/class12.html): Maths, Physics,
+  Chemistry, Biology, Business Studies, Accountancy, Economics and more.
+- [Sample papers](https://examsolves.in/class12.html): official CBSE sample
+  papers, solved.
+
+## Other resources
+
+- [Formula sheets](https://examsolves.in/formulas.html): every Maths, Physics
+  and Chemistry formula in one place, free to download as PDF.
+- [CBSE Updates](https://examsolves.in/updates.html): dated news on CBSE
+  circulars, datesheets and syllabus changes, each citing its official
+  cbse.gov.in source.
+
+## Sitemap
+
+A complete, machine-readable list of every page is at
+https://examsolves.in/sitemap.xml

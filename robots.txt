@@ -1,4 +1,36 @@
 User-agent: *
 Allow: /
 
+# Explicitly allowed AI crawlers/answer-engine bots (the wildcard rule above
+# already permits them, but naming them keeps intent unambiguous for
+# AI-platform discovery: ChatGPT/OpenAI, Claude/Anthropic, Google AI
+# Overviews/Gemini, Perplexity, and Common Crawl, which several other AI
+# systems train or retrieve from).
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
 Sitemap: https://examsolves.in/sitemap.xml
