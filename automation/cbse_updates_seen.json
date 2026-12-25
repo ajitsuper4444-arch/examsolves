@@ -1,0 +1,15 @@
+{
+  "_comment": "Circular/notice IDs already covered on ExamSolves or pre-dating the automation start (2026-12-25). The monitor only drafts posts for student-relevant items NOT in this list.",
+  "seen_ids": [
+    "Acad-86-2026", "Acad-80-2026", "Acad-79-2026", "Acad-72-2026", "Acad-69-2026",
+    "Acad-68-2026", "Acad-67-2026", "Acad-64-2026", "Acad-41-2026", "Acad-29-2026",
+    "Acad-23-2026", "Acad-19-2026", "Acad-15-2026", "Acad-14-2026", "Acad-07-2026",
+    "SARAS-16-2026", "SARAS-02-2026", "SARAS-01-2026",
+    "examcirc-2026-07-18-class10-second-board-results",
+    "examcirc-2026-07-17-senior-secondary-supplementary-datesheet",
+    "examcirc-2026-04-02-qr-code-advisory",
+    "examcirc-2026-03-30-unauthorized-fees",
+    "examsolves-post-cbse-class-10-12-datesheet-2027",
+    "examsolves-post-cbse-sample-papers-2026-27-released"
+  ]
+}
