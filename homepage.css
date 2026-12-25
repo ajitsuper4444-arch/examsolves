@@ -129,7 +129,7 @@
 .hb-btn-outline { background: rgba(255,255,255,.06); color: #fff; border: 1.5px solid rgba(255,255,255,.3); }
 .hb-btn-outline:hover { border-color: var(--hb-coral); background: rgba(255,255,255,.1); }
 
-.hb-hero-art { flex: 1 1 380px; max-width: 420px; position: relative; }
+.hb-hero-art { max-width: 420px; margin: 0 auto 8px; position: relative; }
 .hb-hero-art img {
   display: block; width: 100%; height: auto; border-radius: 28px;
   box-shadow: 0 24px 50px -16px rgba(0,0,0,.55);
@@ -152,35 +152,73 @@
 .hb-qa-title { font-size: 15px; font-weight: 800; color: var(--hb-ink); margin-bottom: 6px; }
 .hb-qa-sub { font-size: 12.5px; color: #6b5d4e; line-height: 1.45; font-weight: 500; }
 
-/* ---------- Desktop: full-bleed landscape banner photo, with the headline/
-   search/CTA text placed BELOW the photo (not overlaid on top of it).
-   Earlier overlay drafts either cropped faces or landed the headline
-   directly over the center student's face at some widths — overlaying text
-   on a photo that has three spread-out subjects can't be made to pass "no
-   face ever hidden" at every desktop width, since object-fit:cover crops
-   differently as the viewport changes. Putting the caption in its own solid
-   band removes that risk entirely while keeping the same full-width photo,
-   navy backdrop and orange accents. Scoped to >900px; mobile/tablet
-   (<=900px, already approved) are untouched. ---------- */
+/* ---------- Desktop: the photo IS the hero's background, full width,
+   edge to edge -- not a boxed element sharing the row with the text.
+   .hb-hero-art is a direct child of .hb-hero (not of .container), so its
+   position:absolute + inset:0 spans the ENTIRE section.
+   In the source photo the trio fills the frame edge to edge -- the left
+   student's hair touches the photo's very left edge, with no clear margin
+   at all. Rather than crop into him (impossible to do safely) or paint an
+   opaque gradient straight over him (hides a face -- not allowed), the
+   photo file itself (students-full.jpg) has a wide band of matching,
+   softly blurred library/desk background added to its LEFT edge before
+   export, so the trio now sits in roughly the right 70% of the image.
+   That means object-fit:cover can show the photo plainly, full width, with
+   zero cropping and zero risk of a face ever sitting under the opaque part
+   of the gradient -- the added band is what the gradient sits over. */
 @media (min-width: 901px) {
-  .hb-hero { padding: 0 0 56px; }
-  .hb-hero-inner { display: block; }
-  .hb-hero-copy { max-width: 640px; }
+  .hb-hero { padding: 0; }
+  .hb-hero::after { display: none; }
+  .hb-hero-inner {
+    display: flex; align-items: center;
+    position: relative; z-index: 2;
+    min-height: clamp(420px, 34vw, 560px); /* controlled height: next section stays in view */
+  }
+  .hb-hero-copy {
+    flex: 0 1 500px; min-width: 300px; max-width: 540px;
+    padding: 0;
+  }
   .hb-hero-art {
-    /* full-bleed width, fixed aspect ratio (not viewport height) so the
-       crop stays consistent and minimal at every desktop width — only ~4%
-       of the photo's height is trimmed, evenly off top and bottom, so all
-       three faces (which sit well clear of both edges) are always fully
-       visible, never covered by cropping or by text. */
-    position: relative; left: 50%; width: 100vw; transform: translateX(-50%);
-    aspect-ratio: 1.85 / 1;
-    margin: 0 0 40px; max-width: none; flex: none; border-radius: 0; overflow: hidden;
+    position: absolute; inset: 0;
+    width: 100%; max-width: none; margin: 0;
+    z-index: 0;
   }
   .hb-hero-art img {
-    width: 100%; height: 100%; object-fit: cover; object-position: center 18%;
+    display: block; width: 100%; height: 100%; max-width: none;
     border-radius: 0; box-shadow: none; outline: none;
+    object-fit: cover; object-position: center 30%;
   }
-  .hb-hero .hero-search { max-width: 520px; }
+  /* the gradient scrim sits on .hb-hero itself (full section width), on
+     top of the photo, behind the text. It is fully opaque only over the
+     added left-side background band (roughly the first 30% of the frame)
+     and is fully clear well before the first real face, so the students
+     themselves are never darkened or covered by text. */
+  .hb-hero::before {
+    content: "";
+    position: absolute; inset: 0; z-index: 1; pointer-events: none;
+    background: linear-gradient(to right,
+      var(--hb-dark) 0%, rgba(15,27,51,.96) 18%,
+      rgba(15,27,51,.7) 26%, rgba(15,27,51,.25) 33%, transparent 40%);
+  }
+  .hb-hero .hero-search { max-width: 440px; margin-bottom: 14px; }
+  .hb-sub { max-width: 440px; font-size: 14.5px; line-height: 1.5; margin-bottom: 18px; }
+  .hb-title { margin: 14px 0 10px; font-size: clamp(26px, 3.4vw, 40px); }
+  .hb-pill { font-size: 12.5px; padding: 6px 14px; }
+  /* Popular-chapter chips aren't part of this layout's required content
+     (pill, headline, sub, search, Class 10/12 CTAs) and their extra row
+     is what was pushing the headline above the hero's controlled height;
+     dropping them here keeps the stack compact without cropping anything. */
+  .hb-chips { display: none; }
+}
+@media (min-width: 901px) and (max-width: 1199px) {
+  /* a narrower text column at this in-between range keeps the CTA row
+     clear of the photo (and its own printed book-spine text) instead of
+     overlapping it */
+  .hb-hero-copy { max-width: 430px; }
+  .hb-hero .hero-search, .hb-sub { max-width: 400px; }
+}
+@media (min-width: 1150px) {
+  .hb-hero-copy { padding-left: clamp(0px, 3vw, 24px); }
 }
 
 /* ---------- Responsive ---------- */
