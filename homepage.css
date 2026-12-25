@@ -125,6 +125,39 @@
 .hb-qa-title { font-size: 15px; font-weight: 800; color: var(--hb-ink); margin-bottom: 6px; }
 .hb-qa-sub { font-size: 12.5px; color: #6b5d4e; line-height: 1.45; font-weight: 500; }
 
+/* ---------- Desktop: full-bleed landscape banner photo with text overlaid,
+   instead of a small portrait box beside the text — per feedback that the
+   portrait photo "looked different" / wasn't effective. Scoped to >900px so
+   the already-tuned mobile/tablet stacked layout (photo-on-top, big CTAs on
+   first screen) is untouched. ---------- */
+@media (min-width: 901px) {
+  .hb-hero { display: flex; align-items: center; padding: 100px 0 110px; }
+  .hb-hero::after { z-index: 1; }
+  .hb-hero-inner { display: block; position: relative; min-height: 460px; }
+  .hb-hero-copy { position: relative; z-index: 2; max-width: 540px; }
+  /* Full-bleed: break .hb-hero-art out of the centered .container so the
+     photo spans the whole section width, edge to edge, behind the text. */
+  .hb-hero-art {
+    /* top/bottom offsets cancel out .hb-hero's own 100px/110px padding above,
+       so the photo fills the whole section height, not just the inner
+       content box. */
+    position: absolute; top: -100px; bottom: -110px; left: 50%; width: 100vw;
+    transform: translateX(-50%);
+    margin: 0; max-width: none; flex: none; border-radius: 0; overflow: hidden; z-index: 0;
+  }
+  .hb-hero-art::after {
+    content: "";
+    position: absolute; inset: 0; z-index: 1;
+    background: linear-gradient(100deg,
+      var(--hb-dark) 0%, rgba(15,27,51,.93) 32%,
+      rgba(15,27,51,.6) 52%, rgba(15,27,51,.15) 72%, transparent 92%);
+  }
+  .hb-hero-art img {
+    width: 100%; height: 100%; object-fit: cover; object-position: center 22%;
+    border-radius: 0; box-shadow: none; outline: none;
+  }
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
   .hb-hero-inner { flex-direction: column; text-align: left; }
