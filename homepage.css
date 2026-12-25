@@ -133,12 +133,24 @@
   .hb-quick-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
 }
 @media (max-width: 640px) {
-  .hb-hero { padding: 28px 0 32px; }
-  .hb-title { font-size: 25px; margin: 14px 0 10px; }
-  .hb-sub { font-size: 13.5px; margin-bottom: 18px; }
-  .hb-hero .hero-search { margin-bottom: 14px; }
-  .hb-chips { margin-bottom: 18px; }
-  .hb-cta-row { gap: 10px; }
-  .hb-btn { flex: 1 1 auto; justify-content: center; padding: 13px 18px; font-size: 14px; }
-  .hb-hero-art img { border-radius: 20px; }
+  .hb-hero { padding: 18px 0 26px; }
+  /* Shrink the photo and reorder the hero so the Class 10/12 buttons land on
+     the first screen without scrolling, as requested: photo (small) → badge
+     → headline → CTA buttons (big) → search → popular chips. */
+  .hb-hero-art { order: -1; margin-bottom: 14px; max-width: 240px; margin-left: auto; margin-right: auto; }
+  .hb-hero-art img { border-radius: 18px; max-height: 150px; object-fit: cover; }
+  .hb-hero-copy { display: flex; flex-direction: column; }
+  .hb-pill { order: 1; }
+  .hb-title { order: 2; font-size: 24px; margin: 10px 0 8px; }
+  .hb-sub { order: 3; font-size: 13.5px; margin-bottom: 16px; }
+  .hb-cta-row { order: 4; gap: 10px; margin-bottom: 20px; }
+  .hb-btn { flex: 1 1 auto; justify-content: center; padding: 17px 18px; font-size: 16.5px; }
+  .hb-hero .hero-search { order: 5; margin-bottom: 14px; }
+  .hb-chips { order: 6; margin-bottom: 4px; }
+  /* Bring the quick-access cards ("2nd page") closer too. */
+  .hb-quick { padding: 18px 0 36px; }
+  .hb-quick-grid { gap: 12px; }
+  .hb-qa-card { padding: 16px; min-height: 92px; }
+  .hb-qa-title { font-size: 14px; }
+  .hb-qa-sub { font-size: 12px; }
 }
