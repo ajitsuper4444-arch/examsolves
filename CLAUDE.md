@@ -80,4 +80,24 @@ don't invent one.
 Adds a recurring, dated news section (`updates.html` + `updates/*.html`) so
 the site has a reason to be re-crawled regularly, with internal links back
 into chapter pages. Every claim in an update post must cite an official CBSE
-source (cbse.gov.in) — no invented dates, circulars, or syllabus changes.
+source (cbse.gov.in or cbseacademic.nic.in) — no invented dates, circulars,
+or syllabus changes.
+
+**Standing rule (as of 2026-12-28): check for fresh CBSE news every session
+that touches this repo, not just when asked.** The owner flagged that the
+section had gone stale (last post 14 days old) while real CBSE circulars kept
+coming out. From now on:
+- At the start of any work session on this repo, search for recent CBSE
+  circulars/news (web search, or cbseacademic.nic.in's circulars page
+  directly) and check whether anything newsworthy has happened since the
+  latest post in `updates/`.
+- If something relevant turns up, verify it against the actual official
+  circular PDF (cbseacademic.nic.in or cbse.gov.in), not just a news
+  aggregator, before writing a post — aggregators get dates/numbers wrong.
+- Add the post following the existing template in `updates/*.html`, add its
+  card to `updates.html` (newest first), and update `sitemap.xml` +
+  `search-index.json` in the same pass.
+- Don't invent relevance — a circular about internal school admin (e.g.
+  Classes I-X project submissions) is still fair content, but tag it
+  accurately (e.g. "Class 10" only, not "Class 12") rather than overstating
+  which audience it affects.
